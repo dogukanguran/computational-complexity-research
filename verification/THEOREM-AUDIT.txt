@@ -1,0 +1,933 @@
+'Task008.booleanity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Task008.and_consistency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Task008.or_consistency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Task008.polarization' depends on axioms: [propext, Quot.sound]
+'recoverSignedProduct' depends on axioms: [propext]
+'analyticEnvelopeScalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'envelopeExcessCleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'quadraticEnvelopeCleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanVerification.project_add' depends on axioms: [propext, Quot.sound]
+'BooleanVerification.projectType_add' depends on axioms: [propext, Quot.sound]
+'BooleanVerification.full_type_coefficient' depends on axioms: [propext, Quot.sound]
+'BooleanVerification.project_separated_product' depends on axioms: [propext, Quot.sound]
+'BooleanVerification.group_degree_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanVerification.contract_middle' depends on axioms: [propext, Quot.sound]
+'BooleanVerification.contract_outer' depends on axioms: [propext, Quot.sound]
+'BooleanVerification.same_contraction_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanVerification.balanced_opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanVerification.balanced_opposite_ceil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanVerification.ordered_pair_accumulation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanVerification.unsat_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanVerification.truth_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanVerification.exact_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanVerification.unique_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanVerification.supplied_count_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanVerification.assignment_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanVerification.count_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanVerification.count_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanVerification.count_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanVerification.NormKernel.dense_exact' depends on axioms: [propext, Quot.sound]
+'BooleanVerification.Scalar.dot_failure' depends on axioms: [propext, Quot.sound]
+'BooleanVerification.Scalar.run_exact' depends on axioms: [propext, Quot.sound]
+'BooleanVerification.Scalar.run_dense' depends on axioms: [propext, Quot.sound]
+'BooleanVerification.Test.failure_left' depends on axioms: [propext]
+'BooleanVerification.Test.failure_right' depends on axioms: [propext, Quot.sound]
+'BooleanVerification.Test.failure_tail' depends on axioms: [propext, Quot.sound]
+'BooleanVerification.Test.run_refines' depends on axioms: [propext, Quot.sound]
+'BooleanVerification.Test.run_dense' depends on axioms: [propext, Quot.sound]
+'BooleanVerification.verifier_refinement' depends on axioms: [propext, Quot.sound]
+'BooleanVerification.count_refinement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanVerification.verifier_dense_equivalence' depends on axioms: [propext, Quot.sound]
+'BooleanVerification.count_dense_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanVerification.decode_encode' depends on axioms: [propext, Quot.sound]
+'BooleanVerification.decoded_id' depends on axioms: [propext, Quot.sound]
+'BooleanVerification.Test.passes_nil' depends on axioms: [propext, Quot.sound]
+'BooleanVerification.Test.passes_cons' depends on axioms: [propext, Quot.sound]
+'BooleanVerification.lift_boolean' depends on axioms: [propext]
+'BooleanVerification.accepts_iff' depends on axioms: [propext, Quot.sound]
+'BooleanVerification.acceptsZero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanVerification.gate_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanVerification.soundness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanVerification.completeness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanVerification.bit_false' does not depend on any axioms
+'BooleanVerification.bit_true' does not depend on any axioms
+'BooleanVerification.bit_boolean' depends on axioms: [propext]
+'BooleanVerification.bit_and' does not depend on any axioms
+'BooleanVerification.bit_or' does not depend on any axioms
+'BooleanVerification.bit_not' does not depend on any axioms
+'BooleanVerification.Vector.sum_zero_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanVerification.Vector.norm_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanVerification.Vector.input_consistency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanVerification.Vector.constant_consistency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanVerification.Vector.not_consistency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanVerification.Vector.output_consistency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanVerification.Vector.mass_of_supported' depends on axioms: [propext, Quot.sound]
+'BooleanVerification.Vector.padded_booleanity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanVerification.Vector.and_consistency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanVerification.Vector.or_consistency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanVerification.Vector.polarization' depends on axioms: [propext, Quot.sound]
+'BooleanVerification.Vector.exact_half' depends on axioms: [propext, Quot.sound]
+'ExactNorm.combine_success_capped' depends on axioms: [propext]
+'ExactNorm.signed_sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.pair_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.checkedDenote_capped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.guards_cap_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.signed_partial_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.denote_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.coeff_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.denote_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.qBound_step' depends on axioms: [propext]
+'ExactNorm.Circuit.qBound_mono' depends on axioms: [propext]
+'ExactNorm.Circuit.two_le_base' depends on axioms: [propext, Quot.sound]
+'ExactNorm.Circuit.quotient_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.bound_cap' depends on axioms: [propext, Quot.sound]
+'ExactNorm.Circuit.light_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.quotient_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.attached_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.represented_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.represented_verifier_refinement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Split.join_left' depends on axioms: [propext, Quot.sound]
+'ExactNorm.Split.join_right' depends on axioms: [propext, Quot.sound]
+'ExactNorm.Split.sum_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Split.card_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.sum_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.factors_balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.factor_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.frontier_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.marker_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.output_heavy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.leaf_light_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.leaf_light_var' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.mul_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.other_light' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.quotient_skip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.quotient_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.quotient_marker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.quotient_extend_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.quotient_extend_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.heavy_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.quotient_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.quotient_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.quotient_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.bounded_spec' depends on axioms: [propext]
+'ExactNorm.combine_spec' depends on axioms: [propext, Quot.sound]
+'ExactNorm.success_capped' depends on axioms: [propext]
+'ExactNorm.add_temporary' depends on axioms: [propext, Quot.sound]
+'ExactNorm.mul_temporary' depends on axioms: [propext, Quot.sound]
+'ExactNorm.Circuit.checkedDenote_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.checkedQuotient_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.checkedAttached_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.literal_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.stage_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.factors_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.guards_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.guarded_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.guarded_promised' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.path_count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.path_count_circuit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Regions.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Regions.ab' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Regions.ce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Regions.ac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Regions.be' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Regions.card_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Regions.eligible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.pack_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.unpacked_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.middle_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.outer_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.pair_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.schoolbook_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.coord_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.empty_group_norm_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.coord_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.coord_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.triple_counts_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.light_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.quotient_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.factor_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.light_labels_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.quotient_labels_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.ordered_pairs_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.lookup_tabulate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.tabulate_count' depends on axioms: [propext, Quot.sound]
+'ExactNorm.Term.store_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.stored_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Agrees.mono' depends on axioms: [propext, Quot.sound]
+'ExactNorm.extend_restrict' depends on axioms: [propext, Quot.sound]
+'ExactNorm.Circuit.denote_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.add_shapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.mul_shapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.coeff_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactNorm.Circuit.coeff_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.Witness.map_valid' depends on axioms: [propext, Quot.sound]
+'Rectangular.commonDen_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.clear_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.scale_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.cleared_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.cleared_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.sum_product_finset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.sum_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.sum_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.trans_mm' depends on axioms: [propext, Quot.sound]
+'Rectangular.Witness.check_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.Witness.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.Witness.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.Witness.rotate_valid' depends on axioms: [propext, Quot.sound]
+'Rectangular.Witness.transpose_valid' depends on axioms: [propext, Quot.sound]
+'Rectangular.strassen_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.strassen_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.block_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.block_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.mm_cast_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.Plan.runInteger_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.accelerated_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.accelerated_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.guarded_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.guarded_accelerated_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.Shape.turn_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.Shape.flipFirst_balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.Shape.flipSecond_balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.Shape.exchange_balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.Shape.putMinimum_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.Shape.orient_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.Shape.r_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.U_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.U_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.U_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.U_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.excess_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.final_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.denominator_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.analytic_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.analytic_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.analytic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.shape_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.normalized_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.mix_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.hull_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.exact_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.vertex_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.vertex_extreme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.vertex_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.vertex_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.Shape.Balanced.nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.Shape.scale_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.Shape.plus_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.analytic_implication' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.weighted_interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.vertex_implication_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.vertex_implication' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.cleared_block_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.runStack_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.leafCalls_product' depends on axioms: [propext]
+'Rectangular.cutShape_balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.cut_flipFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.cut_flipSecond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.cut_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.flip_term_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.exchange_term_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.orient_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.padding_dimensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.sameWitnessPlan_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.Witness.tensor_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.Witness.tensor_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.Witness.tensor_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.Witness.restrict_valid' depends on axioms: [propext, Quot.sound]
+'Rectangular.pad_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.pad_outside_column' depends on axioms: [propext, Quot.sound]
+'Rectangular.crop_mm_pad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangular.Plan.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Task008.booleanity {ι : Type} [Fintype ι] (w : ι → ℤ) : Task008.dot w w = Task008.mass w ↔ Task008.IsBoolean w
+Task008.and_consistency {ι : Type} [Fintype ι] (u v w : ι → ℤ) (hu : Task008.IsBoolean u) (hv : Task008.IsBoolean v) :
+  Task008.dot w w = Task008.mass w ∧
+      Task008.dot w u = Task008.mass w ∧ Task008.dot w v = Task008.mass w ∧ Task008.mass w = Task008.dot u v ↔
+    ∀ (i : ι), w i = u i * v i
+Task008.or_consistency {ι : Type} [Fintype ι] (u v w : ι → ℤ) (hu : Task008.IsBoolean u) (hv : Task008.IsBoolean v) :
+  Task008.dot w w = Task008.mass w ∧
+      Task008.dot w u = Task008.mass u ∧
+        Task008.dot w v = Task008.mass v ∧ Task008.mass w = Task008.mass u + Task008.mass v - Task008.dot u v ↔
+    ∀ (i : ι), w i = u i + v i - u i * v i
+Task008.polarization {ι : Type} [Fintype ι] (u v : ι → ℤ) :
+  (Task008.dot (fun i => u i + v i) fun i => u i + v i) - Task008.dot u u - Task008.dot v v = 2 * Task008.dot u v
+recoverSignedProduct (value scale target : ℤ) (hs : 0 < scale) (hv : value = scale * target) :
+  value / scale = target ∧ value % scale = 0
+analyticEnvelopeScalar (d r : ℝ) (hd : 0 < d) (hlo : d / 3 ≤ r) (hhi : r ≤ d / 2) :
+  d - r + r ^ 2 / (16 * (d - 3 * r / 2)) ≤ 49 * d / 72
+envelopeExcessCleared (b S p : ℝ) (hb : 0 < b) (hS : b < S) (hp : b * (S - b) ≤ p) (hbranch : p ≤ b * S) :
+  (b * S - p) ^ 2 * (S - b) ≤ b ^ 3 * p
+quadraticEnvelopeCleared (b r S : ℝ) (hb : 0 ≤ b) (hbr : 2 * b ≤ r) (hS : r < 2 * S) :
+  b ^ 2 * (S - r / 2) ≤ (r / 2) ^ 2 * (S - b)
+BooleanVerification.project_add {ι : Type} (keep : ι → Bool) (f g : BooleanVerification.Vector ι) :
+  BooleanVerification.project keep (f + g) = BooleanVerification.project keep f + BooleanVerification.project keep g
+BooleanVerification.projectType_add {M G : Type} [Fintype G] (degree : M → G → ℕ) (target : G → Bool)
+  (f g : BooleanVerification.Vector M) :
+  BooleanVerification.projectType degree target (f + g) =
+    BooleanVerification.projectType degree target f + BooleanVerification.projectType degree target g
+BooleanVerification.full_type_coefficient {M G : Type} [Fintype G] (degree : M → G → ℕ)
+  (f : BooleanVerification.Vector M) (m : M) :
+  BooleanVerification.projectType degree (fun x => true) f m = if ∀ (j : G), degree m j = 1 then f m else 0
+BooleanVerification.project_separated_product {ι κ : Type} (left : ι → Bool) (right : κ → Bool)
+  (f : BooleanVerification.Vector ι) (g : BooleanVerification.Vector κ) :
+  (BooleanVerification.project (fun x => left x.1 && right x.2) fun x => f x.1 * g x.2) = fun x =>
+    BooleanVerification.project left f x.1 * BooleanVerification.project right g x.2
+BooleanVerification.group_degree_split {ι : Type} (a b : ι → ℕ) (target : ι → Bool)
+  (h : ∀ (i : ι), a i + b i = if target i = true then 1 else 0) (i : ι) :
+  if target i = true then a i = 1 ∧ b i = 0 ∨ a i = 0 ∧ b i = 1 else a i = 0 ∧ b i = 0
+BooleanVerification.contract_middle {A B D R : Type} [Fintype A] [Fintype B] [Fintype D] [Fintype R] (f : A → B → ℤ)
+  (g : D → R → ℤ) (u : A → D → ℤ) (v : B → R → ℤ) :
+  ∑ i, ∑ l, ∑ j, ∑ k, f i j * g k l * u i k * v j l = ∑ i, ∑ l, (∑ j, f i j * v j l) * ∑ k, u i k * g k l
+BooleanVerification.contract_outer {A B D R : Type} [Fintype A] [Fintype B] [Fintype D] [Fintype R] (f : A → B → ℤ)
+  (g : D → R → ℤ) (u : A → D → ℤ) (v : B → R → ℤ) :
+  ∑ j, ∑ k, ∑ i, ∑ l, f i j * g k l * u i k * v j l = ∑ j, ∑ k, (∑ i, f i j * u i k) * ∑ l, g k l * v j l
+BooleanVerification.same_contraction_sum {A B D R : Type} [Fintype A] [Fintype B] [Fintype D] [Fintype R]
+  (f : A → B → ℤ) (g : D → R → ℤ) (u : A → D → ℤ) (v : B → R → ℤ) :
+  ∑ i, ∑ l, ∑ j, ∑ k, f i j * g k l * u i k * v j l = ∑ j, ∑ k, ∑ i, ∑ l, f i j * g k l * u i k * v j l
+BooleanVerification.balanced_opposite (a b c e k d : ℕ) (h : 6 * (k - 1) < d) (hab : d ≤ 3 * (a + b))
+  (hac : d ≤ 3 * (a + c)) (hbe : d ≤ 3 * (b + e)) (hce : d ≤ 3 * (c + e)) : k ≤ a ∧ k ≤ e ∨ k ≤ b ∧ k ≤ c
+BooleanVerification.balanced_opposite_ceil (a b c e d : ℕ) (hd : 2 ≤ d) (hab : d ≤ 3 * (a + b)) (hac : d ≤ 3 * (a + c))
+  (hbe : d ≤ 3 * (b + e)) (hce : d ≤ 3 * (c + e)) :
+  let k := (d + 5) / 6;
+  k ≤ a ∧ k ≤ e ∨ k ≤ b ∧ k ≤ c
+BooleanVerification.ordered_pair_accumulation {ι S T : Type} [Fintype ι] [Fintype S] [Fintype T]
+  (f : S → BooleanVerification.Vector ι) (g : T → BooleanVerification.Vector ι) :
+  (BooleanVerification.Vector.dot (fun x => ∑ i, f i x) fun x => ∑ j, g j x) = ∑ i, ∑ j, (f i).dot (g j)
+BooleanVerification.unsat_correct {n g : ℕ} (C : BooleanVerification.Circuit n g) :
+  (∃ W, BooleanVerification.acceptsZero C BooleanVerification.Layout.dense W = true) ↔
+    BooleanVerification.Unsatisfiable C
+BooleanVerification.truth_mass {n g : ℕ} (C : BooleanVerification.Circuit n g) :
+  BooleanVerification.Vector.mass BooleanVerification.Layout.dense.genuine
+      (BooleanVerification.truth C BooleanVerification.Layout.dense C.output) =
+    ↑(BooleanVerification.count C)
+BooleanVerification.exact_count {n g : ℕ} (C : BooleanVerification.Circuit n g)
+  (W : BooleanVerification.Certificate g (BooleanVerification.Assignment n))
+  (h : BooleanVerification.accepts C BooleanVerification.Layout.dense W = true) :
+  BooleanVerification.Vector.mass BooleanVerification.Layout.dense.genuine (W C.output) = ↑(BooleanVerification.count C)
+BooleanVerification.unique_count {n g : ℕ} (C : BooleanVerification.Circuit n g)
+  (W V : BooleanVerification.Certificate g (BooleanVerification.Assignment n))
+  (hW : BooleanVerification.accepts C BooleanVerification.Layout.dense W = true)
+  (hV : BooleanVerification.accepts C BooleanVerification.Layout.dense V = true) :
+  BooleanVerification.Vector.mass BooleanVerification.Layout.dense.genuine (W C.output) =
+    BooleanVerification.Vector.mass BooleanVerification.Layout.dense.genuine (V C.output)
+BooleanVerification.supplied_count_correct {n g : ℕ} (C : BooleanVerification.Circuit n g) (claimed : ℤ) :
+  (∃ W, BooleanVerification.acceptsCount C W claimed = true) ↔ claimed = ↑(BooleanVerification.count C)
+BooleanVerification.assignment_card (n : ℕ) : Fintype.card (BooleanVerification.Assignment n) = 2 ^ n
+BooleanVerification.count_upper {n g : ℕ} (C : BooleanVerification.Circuit n g) : BooleanVerification.count C ≤ 2 ^ n
+BooleanVerification.count_zero {n g : ℕ} (C : BooleanVerification.Circuit n g) :
+  BooleanVerification.count C = 0 ↔ BooleanVerification.Unsatisfiable C
+BooleanVerification.count_full {n g : ℕ} (C : BooleanVerification.Circuit n g) :
+  BooleanVerification.count C = 2 ^ n ↔ ∀ (x : BooleanVerification.Assignment n), C.result x = true
+BooleanVerification.NormKernel.dense_exact {ι : Type} [Fintype ι] : BooleanVerification.NormKernel.dense.Exact
+BooleanVerification.Scalar.dot_failure {ι : Type} (K : BooleanVerification.NormKernel ι)
+  (u v : BooleanVerification.Vector ι) (h : K (u + v) = none ∨ K u = none ∨ K v = none) :
+  BooleanVerification.Scalar.run K (BooleanVerification.Scalar.dot u v) = none
+BooleanVerification.Scalar.run_exact {ι : Type} [Fintype ι] (K : BooleanVerification.NormKernel ι) (hK : K.Exact)
+  (a : BooleanVerification.Scalar ι) (z : ℤ) (h : BooleanVerification.Scalar.run K a = some z) : z = a.value
+BooleanVerification.Scalar.run_dense {ι : Type} [Fintype ι] (a : BooleanVerification.Scalar ι) :
+  BooleanVerification.Scalar.run BooleanVerification.NormKernel.dense a = some a.value
+BooleanVerification.Test.failure_left {ι : Type} (K : BooleanVerification.NormKernel ι)
+  (a b : BooleanVerification.Scalar ι) (t : BooleanVerification.Test ι)
+  (h : BooleanVerification.Scalar.run K a = none) : BooleanVerification.Test.run K ((a, b) :: t) = none
+BooleanVerification.Test.failure_right {ι : Type} (K : BooleanVerification.NormKernel ι)
+  (a b : BooleanVerification.Scalar ι) (t : BooleanVerification.Test ι)
+  (h : BooleanVerification.Scalar.run K b = none) : BooleanVerification.Test.run K ((a, b) :: t) = none
+BooleanVerification.Test.failure_tail {ι : Type} (K : BooleanVerification.NormKernel ι)
+  (a b : BooleanVerification.Scalar ι) (t : BooleanVerification.Test ι) (h : BooleanVerification.Test.run K t = none) :
+  BooleanVerification.Test.run K ((a, b) :: t) = none
+BooleanVerification.Test.run_refines {ι : Type} [Fintype ι] (K : BooleanVerification.NormKernel ι) (hK : K.Exact)
+  (t : BooleanVerification.Test ι) (h : BooleanVerification.Test.run K t = some ()) : t.passes = true
+BooleanVerification.Test.run_dense {ι : Type} [Fintype ι] (t : BooleanVerification.Test ι) :
+  BooleanVerification.Test.run BooleanVerification.NormKernel.dense t = some () ↔ t.passes = true
+BooleanVerification.verifier_refinement {n g : ℕ} {ι : Type} [Fintype ι] (K : BooleanVerification.NormKernel ι)
+  (hK : K.Exact) (C : BooleanVerification.Circuit n g) (L : BooleanVerification.Layout n ι)
+  (W : BooleanVerification.Certificate g ι) (zeroOutput : Bool)
+  (h : BooleanVerification.verifyWith K C L W zeroOutput = some ()) :
+  (if zeroOutput = true then BooleanVerification.acceptsZero C L W else BooleanVerification.accepts C L W) = true
+BooleanVerification.count_refinement {n g : ℕ} (K : BooleanVerification.NormKernel (BooleanVerification.Assignment n))
+  (hK : K.Exact) (C : BooleanVerification.Circuit n g)
+  (W : BooleanVerification.Certificate g (BooleanVerification.Assignment n)) (answer : ℤ)
+  (h : BooleanVerification.countWith K C W = some answer) : answer = ↑(BooleanVerification.count C)
+BooleanVerification.verifier_dense_equivalence {n g : ℕ} {ι : Type} [Fintype ι] (C : BooleanVerification.Circuit n g)
+  (L : BooleanVerification.Layout n ι) (W : BooleanVerification.Certificate g ι) (zeroOutput : Bool) :
+  BooleanVerification.verifyWith BooleanVerification.NormKernel.dense C L W zeroOutput = some () ↔
+    (if zeroOutput = true then BooleanVerification.acceptsZero C L W else BooleanVerification.accepts C L W) = true
+BooleanVerification.count_dense_complete {n g : ℕ} (C : BooleanVerification.Circuit n g) :
+  BooleanVerification.countWith BooleanVerification.NormKernel.dense C
+      (BooleanVerification.truth C BooleanVerification.Layout.dense) =
+    some ↑(BooleanVerification.count C)
+BooleanVerification.decode_encode {g : ℕ} {ι : Type} (W : BooleanVerification.Certificate g ι) :
+  BooleanVerification.decode g (BooleanVerification.encode W) = some W
+BooleanVerification.decoded_id {g : ℕ} {ι : Type} (records : List (BooleanVerification.Record ι))
+  (W : BooleanVerification.Certificate g ι) (h : BooleanVerification.decode g records = some W) :
+  ∃ (size : records.length = g), ∀ (i : Fin g), records.get (Fin.cast ⋯ i) = (↑i, W i)
+BooleanVerification.Test.passes_nil {ι : Type} [Fintype ι] : BooleanVerification.Test.passes [] = true
+BooleanVerification.Test.passes_cons {ι : Type} [Fintype ι] (a b : BooleanVerification.Scalar ι)
+  (t : BooleanVerification.Test ι) :
+  BooleanVerification.Test.passes ((a, b) :: t) = true ↔ a.value = b.value ∧ t.passes = true
+BooleanVerification.lift_boolean {n : ℕ} {ι : Type} (L : BooleanVerification.Layout n ι)
+  (f : BooleanVerification.Assignment n → Bool) : BooleanVerification.Vector.BooleanOn L.genuine (L.lift f)
+BooleanVerification.accepts_iff {n g : ℕ} {ι : Type} [Fintype ι] (C : BooleanVerification.Circuit n g)
+  (L : BooleanVerification.Layout n ι) (W : BooleanVerification.Certificate g ι) :
+  BooleanVerification.accepts C L W = true ↔ ∀ (i : Fin g), (BooleanVerification.gateTest C L W i).passes = true
+BooleanVerification.acceptsZero_iff {n g : ℕ} {ι : Type} [Fintype ι] (C : BooleanVerification.Circuit n g)
+  (L : BooleanVerification.Layout n ι) (W : BooleanVerification.Certificate g ι) :
+  BooleanVerification.acceptsZero C L W = true ↔ BooleanVerification.accepts C L W = true ∧ W C.output = 0
+BooleanVerification.gate_correct {n g : ℕ} {ι : Type} [Fintype ι] (C : BooleanVerification.Circuit n g)
+  (L : BooleanVerification.Layout n ι) (W : BooleanVerification.Certificate g ι) (i : Fin g)
+  (earlier :
+    ∀ (j : Fin ↑i),
+      W (BooleanVerification.Circuit.before i j) =
+        BooleanVerification.truth C L (BooleanVerification.Circuit.before i j)) :
+  (BooleanVerification.gateTest C L W i).passes = true ↔ W i = BooleanVerification.truth C L i
+BooleanVerification.soundness {n g : ℕ} {ι : Type} [Fintype ι] (C : BooleanVerification.Circuit n g)
+  (L : BooleanVerification.Layout n ι) (W : BooleanVerification.Certificate g ι)
+  (h : BooleanVerification.accepts C L W = true) (i : Fin g) : W i = BooleanVerification.truth C L i
+BooleanVerification.completeness {n g : ℕ} {ι : Type} [Fintype ι] (C : BooleanVerification.Circuit n g)
+  (L : BooleanVerification.Layout n ι) : BooleanVerification.accepts C L (BooleanVerification.truth C L) = true
+BooleanVerification.bit_false : BooleanVerification.bit false = 0
+BooleanVerification.bit_true : BooleanVerification.bit true = 1
+BooleanVerification.bit_boolean (b : Bool) : BooleanVerification.bit b = 0 ∨ BooleanVerification.bit b = 1
+BooleanVerification.bit_and (a b : Bool) :
+  BooleanVerification.bit (a && b) = BooleanVerification.bit a * BooleanVerification.bit b
+BooleanVerification.bit_or (a b : Bool) :
+  BooleanVerification.bit (a || b) =
+    BooleanVerification.bit a + BooleanVerification.bit b - BooleanVerification.bit a * BooleanVerification.bit b
+BooleanVerification.bit_not (a : Bool) : (BooleanVerification.bit !a) = 1 - BooleanVerification.bit a
+BooleanVerification.Vector.sum_zero_term {ι : Type} [Fintype ι] (f : ι → ℤ) (hn : ∀ (i : ι), 0 ≤ f i)
+  (hz : ∑ i, f i = 0) (i : ι) : f i = 0
+BooleanVerification.Vector.norm_zero {ι : Type} [Fintype ι] (w : BooleanVerification.Vector ι) :
+  w.norm = 0 ↔ ∀ (i : ι), w i = 0
+BooleanVerification.Vector.input_consistency {ι : Type} [Fintype ι] (w expected : BooleanVerification.Vector ι) :
+  (BooleanVerification.Vector.norm fun i => w i - expected i) = 0 ↔ w = expected
+BooleanVerification.Vector.constant_consistency {ι : Type} [Fintype ι] (genuine : ι → Bool)
+  (w : BooleanVerification.Vector ι) (e : Bool) :
+  (BooleanVerification.Vector.norm fun i => w i - BooleanVerification.bit e * BooleanVerification.bit (genuine i)) = 0 ↔
+    w = fun i => BooleanVerification.bit e * BooleanVerification.bit (genuine i)
+BooleanVerification.Vector.not_consistency {ι : Type} [Fintype ι] (genuine : ι → Bool)
+  (u w : BooleanVerification.Vector ι) :
+  (BooleanVerification.Vector.norm fun i => w i + u i - BooleanVerification.bit (genuine i)) = 0 ↔
+    w = fun i => BooleanVerification.bit (genuine i) - u i
+BooleanVerification.Vector.output_consistency {ι : Type} [Fintype ι] (w : BooleanVerification.Vector ι) :
+  w.norm = 0 ↔ w = 0
+BooleanVerification.Vector.mass_of_supported {ι : Type} [Fintype ι] (genuine : ι → Bool)
+  (w : BooleanVerification.Vector ι) (hw : BooleanVerification.Vector.Supported genuine w) :
+  BooleanVerification.Vector.mass genuine w = Task008.mass w
+BooleanVerification.Vector.padded_booleanity {ι : Type} [Fintype ι] (genuine : ι → Bool)
+  (w : BooleanVerification.Vector ι) :
+  w.norm = BooleanVerification.Vector.mass genuine w ↔ BooleanVerification.Vector.BooleanOn genuine w
+BooleanVerification.Vector.and_consistency {ι : Type} [Fintype ι] (genuine : ι → Bool)
+  (u v w : BooleanVerification.Vector ι) (hu : BooleanVerification.Vector.BooleanOn genuine u)
+  (hv : BooleanVerification.Vector.BooleanOn genuine v) :
+  w.norm = BooleanVerification.Vector.mass genuine w ∧
+      w.dot u = BooleanVerification.Vector.mass genuine w ∧
+        w.dot v = BooleanVerification.Vector.mass genuine w ∧ BooleanVerification.Vector.mass genuine w = u.dot v ↔
+    w = fun i => u i * v i
+BooleanVerification.Vector.or_consistency {ι : Type} [Fintype ι] (genuine : ι → Bool)
+  (u v w : BooleanVerification.Vector ι) (hu : BooleanVerification.Vector.BooleanOn genuine u)
+  (hv : BooleanVerification.Vector.BooleanOn genuine v) :
+  w.norm = BooleanVerification.Vector.mass genuine w ∧
+      w.dot u = BooleanVerification.Vector.mass genuine u ∧
+        w.dot v = BooleanVerification.Vector.mass genuine v ∧
+          BooleanVerification.Vector.mass genuine w =
+            BooleanVerification.Vector.mass genuine u + BooleanVerification.Vector.mass genuine v - u.dot v ↔
+    w = fun i => u i + v i - u i * v i
+BooleanVerification.Vector.polarization {ι : Type} [Fintype ι] (u v : BooleanVerification.Vector ι) :
+  (u + v).norm - u.norm - v.norm = 2 * u.dot v
+BooleanVerification.Vector.exact_half {ι : Type} [Fintype ι] (u v : BooleanVerification.Vector ι) :
+  ((u + v).norm - u.norm - v.norm) / 2 = u.dot v
+ExactNorm.combine_success_capped {M : ℕ} {op : ℤ → ℤ → ℤ} {u v : Option ℤ} {z : ℤ}
+  (h : ExactNorm.combine M op u v = some z) : z.natAbs ≤ M
+ExactNorm.signed_sum_bound {α : Type} (S : Finset α) (f : α → ℤ) (M : ℕ) (h : ∀ x ∈ S, (f x).natAbs ≤ M) :
+  (∑ x ∈ S, f x).natAbs ≤ S.card * M
+ExactNorm.pair_abs {d : ℕ} {w : ExactNorm.Width d} {p q : ExactNorm.Term w} {M : ℕ} (hp : p.Capped M)
+  (hq : q.Capped M) : (ExactNorm.pair p q).natAbs ≤ Fintype.card (ExactNorm.fullCoord w) * M ^ 4
+ExactNorm.Circuit.checkedDenote_capped {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (L : ℕ)
+  (x : ExactNorm.Point w) (i : Fin s) (z : ℤ) (hz : C.checkedDenote L x i = some z) :
+  z.natAbs ≤ ExactNorm.Circuit.cap s L
+ExactNorm.Circuit.guards_cap_factors {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (L : ℕ)
+  (hg : C.guards L = true) (γ : C.Marker) : (C.factors γ).Capped (ExactNorm.Circuit.cap s L)
+ExactNorm.Circuit.signed_partial_bound {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (L m : ℕ)
+  (hw : ∀ (j : ExactNorm.Group d), w j ≤ m) (hg : C.guards L = true) (I : Finset C.Marker)
+  (J : C.Marker → Finset C.Marker) :
+  (∑ i ∈ I, ∑ j ∈ J i, ExactNorm.pair (C.factors i) (C.factors j)).natAbs ≤
+    s * s * m ^ d * ExactNorm.Circuit.cap s L ^ 4
+ExactNorm.Circuit.denote_missing {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (i : Fin s)
+  (x : ExactNorm.Point w) (j : ExactNorm.Group d) (hj : j ∈ C.shape i) (hx : x j = none) : C.denote x i = 0
+ExactNorm.Circuit.coeff_abs_le {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (i : Fin s)
+  (x : ExactNorm.Coord w (C.shape i)) : (C.coeff i x).natAbs ≤ C.OneNorm i
+ExactNorm.Circuit.denote_bound {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (L : ℕ) (H : C.Promised L)
+  (x : ExactNorm.Point w) (i : Fin s) : (C.denote x i).natAbs ≤ 2 ^ L
+ExactNorm.Circuit.qBound_step (L k : ℕ) :
+  ExactNorm.Circuit.QBound L (k + 1) = 2 ^ (L + 1) * ExactNorm.Circuit.QBound L k
+ExactNorm.Circuit.qBound_mono (L : ℕ) {i j : ℕ} (h : i ≤ j) :
+  ExactNorm.Circuit.QBound L i ≤ ExactNorm.Circuit.QBound L j
+ExactNorm.Circuit.two_le_base (L : ℕ) : 2 ≤ 2 ^ (L + 1)
+ExactNorm.Circuit.quotient_bound {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (L : ℕ)
+  (H : C.Promised L) (x : ExactNorm.Point w) (γ i : Fin s) :
+  (C.quotient x γ i).natAbs ≤ ExactNorm.Circuit.QBound L (↑i + 1)
+ExactNorm.Circuit.bound_cap (s L : ℕ) : ExactNorm.Circuit.QBound L (s + 1) ≤ ExactNorm.Circuit.cap s L
+ExactNorm.Circuit.light_cap {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (L : ℕ) (H : C.Promised L)
+  (x : ExactNorm.Point w) (i : Fin s) : (C.denote x i).natAbs ≤ ExactNorm.Circuit.cap s L
+ExactNorm.Circuit.quotient_cap {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (L : ℕ) (H : C.Promised L)
+  (x : ExactNorm.Point w) (γ i : Fin s) : (C.quotient x γ i).natAbs ≤ ExactNorm.Circuit.cap s L
+ExactNorm.Circuit.attached_cap {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (L : ℕ) (H : C.Promised L)
+  (x : ExactNorm.Point w) (γ : C.Marker) :
+  (C.denote x (C.splitMarker γ).small * C.quotient x (↑γ) C.output).natAbs ≤ ExactNorm.Circuit.cap s L
+ExactNorm.represented_exact {d : ℕ} {w : ExactNorm.Width d} {ι : Type} [Fintype ι] (hd : 2 ≤ d)
+  (e : ι ≃ ExactNorm.fullCoord w) (compile : (v : BooleanVerification.Vector ι) → Option (ExactNorm.Representation e v))
+  (L : ℕ) : (ExactNorm.representedKernel e compile L).Exact
+ExactNorm.represented_verifier_refinement {d : ℕ} {w : ExactNorm.Width d} {ι : Type} [Fintype ι] {n g : ℕ} (hd : 2 ≤ d)
+  (e : ι ≃ ExactNorm.fullCoord w) (compile : (v : BooleanVerification.Vector ι) → Option (ExactNorm.Representation e v))
+  (L : ℕ) (C : BooleanVerification.Circuit n g) (layout : BooleanVerification.Layout n ι)
+  (W : BooleanVerification.Certificate g ι) (zeroOutput : Bool)
+  (h : BooleanVerification.verifyWith (ExactNorm.representedKernel e compile L) C layout W zeroOutput = some ()) :
+  (if zeroOutput = true then BooleanVerification.acceptsZero C layout W else BooleanVerification.accepts C layout W) =
+    true
+ExactNorm.Split.join_left {d : ℕ} {w : ExactNorm.Width d} {S A B : ExactNorm.Shape d} (p : ExactNorm.Split S A B)
+  (a : ExactNorm.Coord w A) (b : ExactNorm.Coord w B) (j : ExactNorm.Group d) (hj : j ∈ A) :
+  p.join a b ⟨j, ⋯⟩ = a ⟨j, hj⟩
+ExactNorm.Split.join_right {d : ℕ} {w : ExactNorm.Width d} {S A B : ExactNorm.Shape d} (p : ExactNorm.Split S A B)
+  (a : ExactNorm.Coord w A) (b : ExactNorm.Coord w B) (j : ExactNorm.Group d) (hj : j ∈ B) :
+  p.join a b ⟨j, ⋯⟩ = b ⟨j, hj⟩
+ExactNorm.Split.sum_join {d : ℕ} {w : ExactNorm.Width d} {S A B : ExactNorm.Shape d} (p : ExactNorm.Split S A B)
+  (f : ExactNorm.Coord w S → ℤ) : ∑ x, f x = ∑ a, ∑ b, f (p.join a b)
+ExactNorm.Split.card_join {d : ℕ} {w : ExactNorm.Width d} {S A B : ExactNorm.Shape d} (p : ExactNorm.Split S A B) :
+  Fintype.card (ExactNorm.Coord w S) = Fintype.card (ExactNorm.Coord w A) * Fintype.card (ExactNorm.Coord w B)
+ExactNorm.sum_swap {α β : Type} [Fintype α] [Fintype β] (f : α → β → ℤ) : ∑ x, ∑ y, f x y = ∑ y, ∑ x, f x y
+ExactNorm.Circuit.factors_balanced {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (γ : C.Marker) :
+  ExactNorm.Circuit.Balanced (C.factors γ).cut
+ExactNorm.Circuit.factor_value {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (γ : C.Marker)
+  (x : ExactNorm.fullCoord w) :
+  (C.factors γ).value x = C.quotient (ExactNorm.extend x) (↑γ) C.output * C.denote (ExactNorm.extend x) ↑γ
+ExactNorm.Circuit.frontier_correct {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (hd : 2 ≤ d)
+  (x : ExactNorm.fullCoord w) : C.outputCoeff x = ∑ γ, (C.factors γ).value x
+ExactNorm.Circuit.marker_count {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) : Fintype.card C.Marker ≤ s
+ExactNorm.Circuit.output_heavy {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (hd : 2 ≤ d) :
+  ¬C.Light C.output
+ExactNorm.Circuit.leaf_light_scalar {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) {i : Fin s} {z : ℤ}
+  (h : C.code i = ExactNorm.Instr.scalar z) : C.Light i
+ExactNorm.Circuit.leaf_light_var {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (hd : 2 ≤ d) {i : Fin s}
+  {j : ExactNorm.Group d} {a : Fin (w j)} (h : C.code i = ExactNorm.Instr.var j a) : C.Light i
+ExactNorm.Circuit.mul_card {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) {i : Fin s} {l r : Fin ↑i}
+  (h : C.code i = ExactNorm.Instr.mul l r) :
+  Finset.card (C.shape i) = Finset.card (C.shape (ExactNorm.before i l)) + Finset.card (C.shape (ExactNorm.before i r))
+ExactNorm.Circuit.other_light {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) {i : Fin s} {l r : Fin ↑i}
+  (h : C.code i = ExactNorm.Instr.mul l r) : C.Light (ExactNorm.before i l) ∨ C.Light (ExactNorm.before i r)
+ExactNorm.Circuit.quotient_skip {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (x : ExactNorm.Point w)
+  (γ i : Fin s) (h : C.Light i ∨ ¬C.shape γ ⊆ C.shape i) : C.quotient x γ i = 0
+ExactNorm.Circuit.quotient_add {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (x : ExactNorm.Point w)
+  (γ : Fin s) {i : Fin s} {l r : Fin ↑i} (h : C.code i = ExactNorm.Instr.add l r) (hi : ¬C.Light i) :
+  C.quotient x γ i = C.quotient x γ (ExactNorm.before i l) + C.quotient x γ (ExactNorm.before i r)
+ExactNorm.Circuit.quotient_marker {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (x : ExactNorm.Point w)
+  (γ : Fin s) {i : Fin s} {l r : Fin ↑i} (h : C.code i = ExactNorm.Instr.mul l r) (hi : ¬C.Light i)
+  (hl : C.Light (ExactNorm.before i l)) (hr : C.Light (ExactNorm.before i r)) :
+  C.quotient x γ i = if γ = i then 1 else 0
+ExactNorm.Circuit.quotient_extend_left {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s)
+  (x : ExactNorm.Point w) (γ : Fin s) {i : Fin s} {l r : Fin ↑i} (h : C.code i = ExactNorm.Instr.mul l r)
+  (hi : ¬C.Light i) (hl : ¬C.Light (ExactNorm.before i l)) :
+  C.quotient x γ i = C.quotient x γ (ExactNorm.before i l) * C.denote x (ExactNorm.before i r)
+ExactNorm.Circuit.quotient_extend_right {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s)
+  (x : ExactNorm.Point w) (γ : Fin s) {i : Fin s} {l r : Fin ↑i} (h : C.code i = ExactNorm.Instr.mul l r)
+  (hi : ¬C.Light i) (hl : C.Light (ExactNorm.before i l)) (hr : ¬C.Light (ExactNorm.before i r)) :
+  C.quotient x γ i = C.denote x (ExactNorm.before i l) * C.quotient x γ (ExactNorm.before i r)
+ExactNorm.Circuit.heavy_expansion {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (hd : 2 ≤ d)
+  (x : ExactNorm.Point w) (i : Fin s) (hh : ¬C.Light i) : C.denote x i = ∑ γ, C.quotient x (↑γ) i * C.denote x ↑γ
+ExactNorm.Circuit.quotient_local {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (γ i : Fin s)
+  (x y : ExactNorm.Point w) (hxy : ExactNorm.Agrees (C.shape i \ C.shape γ) x y) : C.quotient x γ i = C.quotient y γ i
+ExactNorm.Circuit.quotient_restrict {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (γ : C.Marker)
+  (i : Fin s) {S : ExactNorm.Shape d} (h : C.shape i \ C.shape ↑γ ⊆ S) (x : ExactNorm.Coord w S) :
+  C.quotientTable γ i (ExactNorm.restrict h x) = C.quotient (ExactNorm.extend x) (↑γ) i
+ExactNorm.Circuit.quotient_width {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (γ : C.Marker)
+  (i : Fin s) (hs : C.shape ↑γ ⊆ C.shape i) : 3 * Finset.card (C.shape i \ C.shape ↑γ) < d
+ExactNorm.bounded_spec {P : Prop} {M : ℕ} {z : ℤ} (h : P → z.natAbs ≤ M) : ExactNorm.Checked P (ExactNorm.bounded M z) z
+ExactNorm.combine_spec {P : Prop} {M : ℕ} {u v : Option ℤ} {a b : ℤ} (f : ℤ → ℤ → ℤ) (ha : ExactNorm.Checked P u a)
+  (hb : ExactNorm.Checked P v b) (h : P → (f a b).natAbs ≤ M) : ExactNorm.Checked P (ExactNorm.combine M f u v) (f a b)
+ExactNorm.success_capped {M : ℕ} {a b : ℤ} (h : ExactNorm.bounded M a = some b) : b.natAbs ≤ M
+ExactNorm.add_temporary {M : ℕ} (hm : 1 ≤ M) {a b : ℤ} (ha : a.natAbs ≤ M) (hb : b.natAbs ≤ M) :
+  (a + b).natAbs ≤ 2 * M ^ 2
+ExactNorm.mul_temporary {M : ℕ} {a b : ℤ} (ha : a.natAbs ≤ M) (hb : b.natAbs ≤ M) : (a * b).natAbs ≤ 2 * M ^ 2
+ExactNorm.Circuit.checkedDenote_spec {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (L : ℕ)
+  (x : ExactNorm.Point w) (i : Fin s) : ExactNorm.Checked (C.Promised L) (C.checkedDenote L x i) (C.denote x i)
+ExactNorm.Circuit.checkedQuotient_spec {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (L : ℕ)
+  (x : ExactNorm.Point w) (γ i : Fin s) :
+  ExactNorm.Checked (C.Promised L) (C.checkedQuotient L x γ i) (C.quotient x γ i)
+ExactNorm.Circuit.checkedAttached_spec {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (L : ℕ)
+  (γ : C.Marker) (x : ExactNorm.Coord w (C.factors γ).cutᶜ) :
+  ExactNorm.Checked (C.Promised L) (C.checkedAttached L γ x) ((C.factors γ).right x)
+ExactNorm.Circuit.literal_ok {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (L : ℕ) (H : C.Promised L)
+  (i : Fin s) : C.literalOK L i = true
+ExactNorm.Circuit.stage_ok {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (L : ℕ) (H : C.Promised L)
+  (i : Fin s) : C.stageOK L i = true
+ExactNorm.Circuit.factors_ok {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (L : ℕ) (H : C.Promised L)
+  (γ : C.Marker) : C.factorsOK L γ = true
+ExactNorm.Circuit.guards_ok {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (L : ℕ) (H : C.Promised L) :
+  C.guards L = true
+ExactNorm.Circuit.guarded_exact {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (hd : 2 ≤ d) (L : ℕ)
+  (z : ℤ) (h : C.guardedNorm L = some z) : z = C.outputCoeff.norm
+ExactNorm.Circuit.guarded_promised {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (hd : 2 ≤ d) (L : ℕ)
+  (H : C.Promised L) : C.guardedNorm L = some C.outputCoeff.norm
+ExactNorm.Circuit.path_count_bound {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (γ i : Fin s) :
+  C.pathCount γ i ≤ 2 ^ ↑i
+ExactNorm.Circuit.path_count_circuit {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (γ i : Fin s) :
+  C.pathCount γ i ≤ 2 ^ s
+ExactNorm.Regions.full {d : ℕ} (S : ExactNorm.Shape d) : ExactNorm.Split Finset.univ S Sᶜ
+ExactNorm.Regions.ab {d : ℕ} (S T : ExactNorm.Shape d) :
+  ExactNorm.Split S (ExactNorm.Regions.a S T) (ExactNorm.Regions.b S T)
+ExactNorm.Regions.ce {d : ℕ} (S T : ExactNorm.Shape d) :
+  ExactNorm.Split Sᶜ (ExactNorm.Regions.c S T) (ExactNorm.Regions.e S T)
+ExactNorm.Regions.ac {d : ℕ} (S T : ExactNorm.Shape d) :
+  ExactNorm.Split T (ExactNorm.Regions.a S T) (ExactNorm.Regions.c S T)
+ExactNorm.Regions.be {d : ℕ} (S T : ExactNorm.Shape d) :
+  ExactNorm.Split Tᶜ (ExactNorm.Regions.b S T) (ExactNorm.Regions.e S T)
+ExactNorm.Regions.card_split {d : ℕ} {S A B : ExactNorm.Shape d} (h : ExactNorm.Split S A B) :
+  Finset.card S = Finset.card A + Finset.card B
+ExactNorm.Regions.eligible {d : ℕ} (S T : ExactNorm.Shape d) (hd : 2 ≤ d) (hs : ExactNorm.Circuit.Balanced S)
+  (ht : ExactNorm.Circuit.Balanced T) :
+  let k := (d + 5) / 6;
+  k ≤ Finset.card (ExactNorm.Regions.a S T) ∧ k ≤ Finset.card (ExactNorm.Regions.e S T) ∨
+    k ≤ Finset.card (ExactNorm.Regions.b S T) ∧ k ≤ Finset.card (ExactNorm.Regions.c S T)
+ExactNorm.pack_restrict {d : ℕ} {w : ExactNorm.Width d} (p q : ExactNorm.Term w)
+  (i : ExactNorm.Coord w (ExactNorm.Regions.a p.cut q.cut)) (j : ExactNorm.Coord w (ExactNorm.Regions.b p.cut q.cut))
+  (k : ExactNorm.Coord w (ExactNorm.Regions.c p.cut q.cut)) (l : ExactNorm.Coord w (ExactNorm.Regions.e p.cut q.cut)) :
+  let x := ExactNorm.pack p q i j k l;
+  ExactNorm.restrict ⋯ x = ⋯.join i j ∧
+    ExactNorm.restrict ⋯ x = ⋯.join k l ∧ ExactNorm.restrict ⋯ x = ⋯.join i k ∧ ExactNorm.restrict ⋯ x = ⋯.join j l
+ExactNorm.unpacked_inner {d : ℕ} {w : ExactNorm.Width d} (p q : ExactNorm.Term w) :
+  BooleanVerification.Vector.dot p.value q.value =
+    ∑ i,
+      ∑ j,
+        ∑ k,
+          ∑ l, ExactNorm.first p q i j * ExactNorm.second p q k l * ExactNorm.third p q i k * ExactNorm.fourth p q j l
+ExactNorm.middle_correct {d : ℕ} {w : ExactNorm.Width d} (p q : ExactNorm.Term w) :
+  ExactNorm.middle p q = BooleanVerification.Vector.dot p.value q.value
+ExactNorm.outer_correct {d : ℕ} {w : ExactNorm.Width d} (p q : ExactNorm.Term w) :
+  ExactNorm.outer p q = BooleanVerification.Vector.dot p.value q.value
+ExactNorm.pair_correct {d : ℕ} {w : ExactNorm.Width d} (p q : ExactNorm.Term w) :
+  ExactNorm.pair p q = BooleanVerification.Vector.dot p.value q.value
+ExactNorm.Circuit.schoolbook_correct {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (hd : 2 ≤ d) :
+  C.schoolbook = C.outputCoeff.norm
+ExactNorm.coord_empty {d : ℕ} (w : ExactNorm.Width d) : Fintype.card (ExactNorm.Coord w ∅) = 1
+ExactNorm.empty_group_norm_zero {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (j : ExactNorm.Group d)
+  (hj : w j = 0) : C.outputCoeff.norm = 0
+ExactNorm.coord_singleton {d : ℕ} (w : ExactNorm.Width d) (j : ExactNorm.Group d) :
+  Fintype.card (ExactNorm.Coord w {j}) = w j
+ExactNorm.coord_bound {d : ℕ} (w : ExactNorm.Width d) (m : ℕ) (hw : ∀ (j : ExactNorm.Group d), w j ≤ m)
+  (S : ExactNorm.Shape d) : Fintype.card (ExactNorm.Coord w S) ≤ m ^ Finset.card S
+ExactNorm.triple_counts_bound {d : ℕ} {w : ExactNorm.Width d} (p q : ExactNorm.Term w) (hd : 2 ≤ d)
+  (hp : ExactNorm.Circuit.Balanced p.cut) (hq : ExactNorm.Circuit.Balanced q.cut) (m : ℕ) (hm : 1 ≤ m)
+  (hw : ∀ (j : ExactNorm.Group d), w j ≤ m) :
+  (ExactNorm.tripleCounts p q).1 ≤ m ^ (d - (d + 5) / 6) ∧ (ExactNorm.tripleCounts p q).2 ≤ m ^ (d - (d + 5) / 6)
+ExactNorm.Circuit.light_cells {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (m : ℕ) (hm : 1 ≤ m)
+  (hw : ∀ (j : ExactNorm.Group d), w j ≤ m) (i : Fin s) (h : C.Light i) :
+  Fintype.card (ExactNorm.Coord w (C.shape i)) ≤ m ^ (2 * d / 3)
+ExactNorm.Circuit.quotient_cells {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (m : ℕ) (hm : 1 ≤ m)
+  (hw : ∀ (j : ExactNorm.Group d), w j ≤ m) (γ : C.Marker) (i : Fin s) (h : C.shape ↑γ ⊆ C.shape i) :
+  Fintype.card (ExactNorm.Coord w (C.shape i \ C.shape ↑γ)) ≤ m ^ (2 * d / 3)
+ExactNorm.Circuit.factor_cells {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (m : ℕ) (hm : 1 ≤ m)
+  (hw : ∀ (j : ExactNorm.Group d), w j ≤ m) (γ : C.Marker) :
+  Fintype.card (ExactNorm.Coord w (C.factors γ).cut) ≤ m ^ (2 * d / 3) ∧
+    Fintype.card (ExactNorm.Coord w (C.factors γ).cutᶜ) ≤ m ^ (2 * d / 3)
+ExactNorm.Circuit.light_labels_bound {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) :
+  Fintype.card { i // C.Light i } ≤ s
+ExactNorm.Circuit.quotient_labels_bound {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) :
+  s * Fintype.card C.Marker ≤ s * s
+ExactNorm.Circuit.ordered_pairs_bound {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) :
+  Fintype.card C.Marker * Fintype.card C.Marker ≤ s * s
+ExactNorm.lookup_tabulate {α : Type} [Fintype α] [DecidableEq α] (f : α → ℤ) (x : α) :
+  ExactNorm.tableLookup (ExactNorm.tabulate f) x = f x
+ExactNorm.tabulate_count {α : Type} [Fintype α] (f : α → ℤ) : (ExactNorm.tabulate f).card = Fintype.card α
+ExactNorm.Term.store_eq {d : ℕ} {w : ExactNorm.Width d} (p : ExactNorm.Term w) : p.store = p
+ExactNorm.Circuit.stored_eq {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) :
+  C.storedSchoolbook = C.schoolbook
+ExactNorm.Agrees.mono {d : ℕ} {w : ExactNorm.Width d} {S T : ExactNorm.Shape d} {x y : ExactNorm.Point w}
+  (h : ExactNorm.Agrees T x y) (sub : S ⊆ T) : ExactNorm.Agrees S x y
+ExactNorm.extend_restrict {d : ℕ} {w : ExactNorm.Width d} {S T : ExactNorm.Shape d} (sub : S ⊆ T)
+  (x : ExactNorm.Coord w T) : ExactNorm.Agrees S (ExactNorm.extend (ExactNorm.restrict sub x)) (ExactNorm.extend x)
+ExactNorm.Circuit.denote_local {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (i : Fin s)
+  (x y : ExactNorm.Point w) (h : ExactNorm.Agrees (C.shape i) x y) : C.denote x i = C.denote y i
+ExactNorm.Circuit.add_shapes {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) {i : Fin s} {l r : Fin ↑i}
+  (h : C.code i = ExactNorm.Instr.add l r) :
+  C.shape (ExactNorm.before i l) = C.shape i ∧ C.shape (ExactNorm.before i r) = C.shape i
+ExactNorm.Circuit.mul_shapes {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) {i : Fin s} {l r : Fin ↑i}
+  (h : C.code i = ExactNorm.Instr.mul l r) :
+  C.shape (ExactNorm.before i l) ∪ C.shape (ExactNorm.before i r) = C.shape i ∧
+    Disjoint (C.shape (ExactNorm.before i l)) (C.shape (ExactNorm.before i r))
+ExactNorm.Circuit.coeff_add {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) {i : Fin s} {l r : Fin ↑i}
+  (h : C.code i = ExactNorm.Instr.add l r) (hl : C.shape (ExactNorm.before i l) ⊆ C.shape i)
+  (hr : C.shape (ExactNorm.before i r) ⊆ C.shape i) (x : ExactNorm.Coord w (C.shape i)) :
+  C.coeff i x =
+    C.coeff (ExactNorm.before i l) (ExactNorm.restrict hl x) + C.coeff (ExactNorm.before i r) (ExactNorm.restrict hr x)
+ExactNorm.Circuit.coeff_mul {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) {i : Fin s} {l r : Fin ↑i}
+  (h : C.code i = ExactNorm.Instr.mul l r) (hl : C.shape (ExactNorm.before i l) ⊆ C.shape i)
+  (hr : C.shape (ExactNorm.before i r) ⊆ C.shape i) (x : ExactNorm.Coord w (C.shape i)) :
+  C.coeff i x =
+    C.coeff (ExactNorm.before i l) (ExactNorm.restrict hl x) * C.coeff (ExactNorm.before i r) (ExactNorm.restrict hr x)
+Rectangular.Witness.map_valid {R S I J K T : Type} [CommSemiring R] [CommSemiring S] [Fintype T] [DecidableEq I]
+  [DecidableEq J] [DecidableEq K] (f : R →+* S) {W : Rectangular.Witness R I J K T} (h : W.Valid) :
+  (Rectangular.Witness.map f W).Valid
+Rectangular.commonDen_pos {A : Type} [Fintype A] (f : A → ℚ) : 0 < Rectangular.commonDen f
+Rectangular.clear_cast {A : Type} [Fintype A] (f : A → ℚ) (a : A) :
+  ↑(Rectangular.clear f a) = ↑(Rectangular.commonDen f) * f a
+Rectangular.scale_pos {I J K T : Type} [Fintype I] [Fintype J] [Fintype K] [Fintype T]
+  (W : Rectangular.Witness ℚ I J K T) : 0 < Rectangular.scale W
+Rectangular.cleared_scalar {I J K T : Type} [Fintype I] [Fintype J] [Fintype K] [Fintype T]
+  (W : Rectangular.Witness ℚ I J K T) [DecidableEq I] [DecidableEq J] [DecidableEq K] (h : W.Valid)
+  (X : Rectangular.Mat ℤ I J) (Y : Rectangular.Mat ℤ J K) (p : I × K) :
+  (Rectangular.clearedWitness W).run X Y p = Rectangular.scale W * Rectangular.mm X Y p
+Rectangular.cleared_exact {I J K T : Type} [Fintype I] [Fintype J] [Fintype K] [Fintype T]
+  (W : Rectangular.Witness ℚ I J K T) [DecidableEq I] [DecidableEq J] [DecidableEq K] (h : W.Valid)
+  (X : Rectangular.Mat ℤ I J) (Y : Rectangular.Mat ℤ J K) (p : I × K) :
+  Rectangular.clearedRun W X Y p = Rectangular.mm X Y p ∧
+    (Rectangular.clearedWitness W).run X Y p % Rectangular.scale W = 0
+Rectangular.sum_product_finset {R I J : Type} [AddCommMonoid R] (a : Finset I) (b : Finset J) (f : I × J → R) :
+  ∑ x ∈ a ×ˢ b, f x = ∑ i ∈ a, ∑ j ∈ b, f (i, j)
+Rectangular.sum_product {R I J : Type} [AddCommMonoid R] [Fintype I] [Fintype J] (f : I × J → R) :
+  ∑ x, f x = ∑ i, ∑ j, f (i, j)
+Rectangular.sum_swap {R I J : Type} [AddCommMonoid R] [Fintype I] [Fintype J] (f : I → J → R) :
+  ∑ i, ∑ j, f i j = ∑ j, ∑ i, f i j
+Rectangular.trans_mm {R I J K : Type} [CommSemiring R] [Fintype J] (X : Rectangular.Mat R I J)
+  (Y : Rectangular.Mat R J K) :
+  Rectangular.trans (Rectangular.mm X Y) = Rectangular.mm (Rectangular.trans Y) (Rectangular.trans X)
+Rectangular.Witness.check_iff {R I J K T : Type} [CommSemiring R] [Fintype T] [Fintype I] [Fintype J] [Fintype K]
+  [DecidableEq I] [DecidableEq J] [DecidableEq K] [DecidableEq R] (W : Rectangular.Witness R I J K T) :
+  W.check = true ↔ W.Valid
+Rectangular.Witness.expand {R I J K T : Type} [CommSemiring R] [Fintype T] [Fintype I] [Fintype J] [Fintype K]
+  (W : Rectangular.Witness R I J K T) (X : Rectangular.Mat R I J) (Y : Rectangular.Mat R J K) (ij : I × K) :
+  W.run X Y ij = ∑ p, ∑ q, W.coefficient p q ij * (X p * Y q)
+Rectangular.Witness.correct {R I J K T : Type} [CommSemiring R] [Fintype T] [Fintype I] [Fintype J] [Fintype K]
+  [DecidableEq I] [DecidableEq J] [DecidableEq K] (W : Rectangular.Witness R I J K T) (h : W.Valid)
+  (X : Rectangular.Mat R I J) (Y : Rectangular.Mat R J K) : W.run X Y = Rectangular.mm X Y
+Rectangular.Witness.rotate_valid {R I J K T : Type} [CommSemiring R] [Fintype T] [DecidableEq I] [DecidableEq J]
+  [DecidableEq K] {W : Rectangular.Witness R I J K T} (h : W.Valid) : W.rotate.Valid
+Rectangular.Witness.transpose_valid {R I J K T : Type} [CommSemiring R] [Fintype T] [DecidableEq I] [DecidableEq J]
+  [DecidableEq K] {W : Rectangular.Witness R I J K T} (h : W.Valid) : W.transpose.Valid
+Rectangular.strassen_valid : Rectangular.strassen.Valid
+Rectangular.strassen_correct (X Y : Rectangular.Mat ℤ (Fin 2) (Fin 2)) :
+  Rectangular.strassen.run X Y = Rectangular.mm X Y
+Rectangular.block_scaled {R I J K T A B C : Type} [CommSemiring R] [Fintype I] [Fintype J] [Fintype K] [Fintype T]
+  [Fintype B] (W : Rectangular.Witness R I J K T) (Δ : R)
+  (hW : ∀ (X : Rectangular.Mat R I J) (Y : Rectangular.Mat R J K) (p : I × K), W.run X Y p = Δ * Rectangular.mm X Y p)
+  (child : Rectangular.Mat R A B → Rectangular.Mat R B C → Rectangular.Mat R A C)
+  (hc : ∀ (X : Rectangular.Mat R A B) (Y : Rectangular.Mat R B C), child X Y = Rectangular.mm X Y)
+  (X : Rectangular.Mat R (I × A) (J × B)) (Y : Rectangular.Mat R (J × B) (K × C)) :
+  Rectangular.blockLayer W child X Y = fun p => Δ * Rectangular.mm X Y p
+Rectangular.block_correct {R I J K T A B C : Type} [CommSemiring R] [Fintype I] [Fintype J] [Fintype K] [Fintype T]
+  [Fintype B] [DecidableEq I] [DecidableEq J] [DecidableEq K] (W : Rectangular.Witness R I J K T) (hW : W.Valid)
+  (child : Rectangular.Mat R A B → Rectangular.Mat R B C → Rectangular.Mat R A C)
+  (hc : ∀ (X : Rectangular.Mat R A B) (Y : Rectangular.Mat R B C), child X Y = Rectangular.mm X Y)
+  (X : Rectangular.Mat R (I × A) (J × B)) (Y : Rectangular.Mat R (J × B) (K × C)) :
+  Rectangular.blockLayer W child X Y = Rectangular.mm X Y
+Rectangular.mm_cast_int {I J K : Type} [Fintype J] (X : Rectangular.Mat ℤ I J) (Y : Rectangular.Mat ℤ J K) (p : I × K) :
+  Rectangular.mm (fun q => ↑(X q)) (fun q => ↑(Y q)) p = ↑(Rectangular.mm X Y p)
+Rectangular.Plan.runInteger_correct {I J K : Type} [Fintype I] [Fintype J] [Fintype K] (plan : Rectangular.Plan ℚ I J K)
+  (h : plan.Valid) (X : Rectangular.Mat ℤ I J) (Y : Rectangular.Mat ℤ J K) : plan.runInteger X Y = Rectangular.mm X Y
+Rectangular.accelerated_pair {d : ℕ} {w : ExactNorm.Width d} (p q : ExactNorm.Term w) (P : Rectangular.PairPlan p q)
+  (h : Rectangular.PairPlan.Valid p q P) :
+  Rectangular.acceleratedPair p q P = BooleanVerification.Vector.dot p.value q.value
+Rectangular.accelerated_norm {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (hd : 2 ≤ d)
+  (P : Rectangular.Plans C) (H : Rectangular.Plans.Valid C P) : Rectangular.acceleratedNorm C P = C.outputCoeff.norm
+Rectangular.guarded_agree {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (hd : 2 ≤ d) (L : ℕ)
+  (P : Rectangular.Plans C) (H : Rectangular.Plans.Valid C P) : Rectangular.guardedAccelerated C L P = C.guardedNorm L
+Rectangular.guarded_accelerated_exact {d s : ℕ} {w : ExactNorm.Width d} (C : ExactNorm.Circuit w s) (hd : 2 ≤ d) (L : ℕ)
+  (P : Rectangular.Plans C) (H : Rectangular.Plans.Valid C P) (z : ℤ)
+  (hz : Rectangular.guardedAccelerated C L P = some z) : z = C.outputCoeff.norm
+Rectangular.Shape.turn_legal (s : Rectangular.Shape) : s.turn = s.flipFirst.flipSecond.exchange
+Rectangular.Shape.flipFirst_balanced {d : ℝ} {s : Rectangular.Shape} (h : Rectangular.Shape.Balanced d s) :
+  Rectangular.Shape.Balanced d s.flipFirst
+Rectangular.Shape.flipSecond_balanced {d : ℝ} {s : Rectangular.Shape} (h : Rectangular.Shape.Balanced d s) :
+  Rectangular.Shape.Balanced d s.flipSecond
+Rectangular.Shape.exchange_balanced {d : ℝ} {s : Rectangular.Shape} (h : Rectangular.Shape.Balanced d s) :
+  Rectangular.Shape.Balanced d s.exchange
+Rectangular.Shape.putMinimum_spec {d : ℝ} {s : Rectangular.Shape} (h : Rectangular.Shape.Balanced d s) :
+  Rectangular.Shape.Balanced d s.putMinimum ∧
+    s.putMinimum.b ≤ s.putMinimum.a ∧ s.putMinimum.b ≤ s.putMinimum.e ∧ s.putMinimum.b ≤ s.putMinimum.c
+Rectangular.Shape.orient_spec {d : ℝ} {s : Rectangular.Shape} (h : Rectangular.Shape.Balanced d s) :
+  Rectangular.Shape.Oriented d s.orient
+Rectangular.Shape.r_interval {d : ℝ} {s : Rectangular.Shape} (h : Rectangular.Shape.Oriented d s) :
+  d / 3 ≤ s.r ∧ s.r ≤ d / 2
+Rectangular.U_first (x y z : ℝ) (h : z * (x + y) ≤ x * y) : Rectangular.U x y z = x + y
+Rectangular.U_second (x y z : ℝ) (h : x * y < z * (x + y)) :
+  Rectangular.U x y z = (x * y + x * z + y * z) ^ 2 / (4 * x * y * z)
+Rectangular.U_symm (x y z : ℝ) : Rectangular.U x y z = Rectangular.U y x z
+Rectangular.U_zero (x y : ℝ) (hx : 0 ≤ x) (hy : 0 ≤ y) : Rectangular.U x y 0 = x + y
+Rectangular.excess_identity (c e b : ℝ) :
+  (c * e + c * b + e * b) ^ 2 - (c + e) * (4 * c * e * b) = (b * (c + e) - c * e) ^ 2
+Rectangular.final_factorization (d r : ℝ) :
+  (49 * d / 72 - (d - r)) * (16 * (d - 3 * r / 2)) - r ^ 2 = (r - d / 3) * (46 * d / 3 - 25 * r)
+Rectangular.denominator_positive {d : ℝ} {s : Rectangular.Shape} (hd : 0 < d) (h : Rectangular.Shape.Oriented d s) :
+  0 < d - s.r - s.b ∧ 0 < d - 3 * s.r / 2
+Rectangular.analytic_first {d : ℝ} {s : Rectangular.Shape} (hd : 0 < d) (h : Rectangular.Shape.Oriented d s) :
+  Rectangular.U s.c s.e s.b ≤ d - s.r + s.b ^ 2 / (4 * (d - s.r - s.b))
+Rectangular.analytic_second {d : ℝ} {s : Rectangular.Shape} (hd : 0 < d) (h : Rectangular.Shape.Oriented d s) :
+  Rectangular.U s.c s.e s.b ≤ d - s.r + s.r ^ 2 / (16 * (d - 3 * s.r / 2))
+Rectangular.analytic_bound {d : ℝ} {s : Rectangular.Shape} (hd : 0 < d) (h : Rectangular.Shape.Oriented d s) :
+  Rectangular.U s.c s.e s.b ≤ 49 * d / 72
+Rectangular.shape_eq {s t : Rectangular.Shape} (ha : s.a = t.a) (hb : s.b = t.b) (he : s.e = t.e) (hc : s.c = t.c) :
+  s = t
+Rectangular.normalized_intervals (r b e : ℝ) :
+  Rectangular.Shape.Oriented 1 { a := r - b, b := b, e := e, c := 1 - r - e } ↔
+    1 / 3 ≤ r ∧ r ≤ 1 / 2 ∧ 0 ≤ b ∧ b ≤ r / 2 ∧ b ≤ e ∧ e ≤ b + (1 - 2 * r)
+Rectangular.mix_feasible (w : Rectangular.Weights) (h : w.Valid) : Rectangular.Shape.Oriented 1 w.mix
+Rectangular.hull_forward {s : Rectangular.Shape} (h : Rectangular.Shape.Oriented 1 s) : ∃ w, w.Valid ∧ w.mix = s
+Rectangular.exact_hull (s : Rectangular.Shape) : Rectangular.Shape.Oriented 1 s ↔ ∃ w, w.Valid ∧ w.mix = s
+Rectangular.vertex_feasible (v : Rectangular.Corner) : Rectangular.Shape.Oriented 1 (Rectangular.vertex v)
+Rectangular.vertex_extreme (v : Rectangular.Corner) (w : Rectangular.Weights) (h : w.Valid)
+  (he : w.mix = Rectangular.vertex v) : w.atCorner v = 1
+Rectangular.vertex_values (v : Rectangular.Corner) :
+  Rectangular.U (Rectangular.vertex v).c (Rectangular.vertex v).e (Rectangular.vertex v).b =
+    Rectangular.vertexEnvelope v
+Rectangular.vertex_bound (v : Rectangular.Corner) : Rectangular.vertexEnvelope v ≤ 49 / 72
+Rectangular.Shape.Balanced.nonnegative {d : ℝ} {s : Rectangular.Shape} (h : Rectangular.Shape.Balanced d s) :
+  s.Nonnegative
+Rectangular.Shape.scale_nonnegative {t : ℝ} {s : Rectangular.Shape} (ht : 0 ≤ t) (hs : s.Nonnegative) :
+  (Rectangular.Shape.scale t s).Nonnegative
+Rectangular.Shape.plus_nonnegative {s t : Rectangular.Shape} (hs : s.Nonnegative) (ht : t.Nonnegative) :
+  (s.plus t).Nonnegative
+Rectangular.analytic_implication (ω : ℝ → ℝ → ℝ → ℝ) (H : Rectangular.MinEnvelope ω) {d : ℝ} {s : Rectangular.Shape}
+  (hd : 0 < d) (h : Rectangular.Shape.Oriented d s) : Rectangular.evalExponent ω s ≤ 49 * d / 72
+Rectangular.weighted_interpolation (ω : ℝ → ℝ → ℝ → ℝ) (hω : Rectangular.ExponentLaws ω) (w : Rectangular.Weights)
+  (hw : w.Valid) : Rectangular.evalExponent ω w.mix ≤ w.average (Rectangular.evalExponent ω)
+Rectangular.vertex_implication_normalized (ω : ℝ → ℝ → ℝ → ℝ) (hω : Rectangular.ExponentLaws ω)
+  (H : Rectangular.MinEnvelope ω) {s : Rectangular.Shape} (hs : Rectangular.Shape.Oriented 1 s) :
+  Rectangular.evalExponent ω s ≤ 49 / 72
+Rectangular.normalize {d : ℝ} {s : Rectangular.Shape} (hd : 0 < d) (hs : Rectangular.Shape.Oriented d s) :
+  Rectangular.Shape.Oriented 1 (Rectangular.Shape.scale d⁻¹ s)
+Rectangular.vertex_implication (ω : ℝ → ℝ → ℝ → ℝ) (hω : Rectangular.ExponentLaws ω) (H : Rectangular.MinEnvelope ω)
+  {d : ℝ} {s : Rectangular.Shape} (hd : 0 < d) (hs : Rectangular.Shape.Oriented d s) :
+  Rectangular.evalExponent ω s ≤ 49 * d / 72
+Rectangular.cleared_block_exact {I J K T A B C : Type} [Fintype I] [Fintype J] [Fintype K] [Fintype T] [Fintype B]
+  [DecidableEq I] [DecidableEq J] [DecidableEq K] (W : Rectangular.Witness ℚ I J K T) (hW : W.Valid)
+  (child : Rectangular.Mat ℤ A B → Rectangular.Mat ℤ B C → Rectangular.Mat ℤ A C)
+  (hc : ∀ (X : Rectangular.Mat ℤ A B) (Y : Rectangular.Mat ℤ B C), child X Y = Rectangular.mm X Y)
+  (X : Rectangular.Mat ℤ (I × A) (J × B)) (Y : Rectangular.Mat ℤ (J × B) (K × C)) (p : (I × A) × K × C) :
+  Rectangular.clearedBlock W child X Y p = Rectangular.mm X Y p ∧
+    Rectangular.blockLayer (Rectangular.clearedWitness W) child X Y p % Rectangular.scale W = 0
+Rectangular.runStack_correct (bs : List Rectangular.Brick) (H : ∀ b ∈ bs, b.witness.Valid)
+  (X : Rectangular.Mat ℤ (Rectangular.Rows bs) (Rectangular.Along bs))
+  (Y : Rectangular.Mat ℤ (Rectangular.Along bs) (Rectangular.Columns bs)) :
+  Rectangular.runStack bs X Y = Rectangular.mm X Y
+Rectangular.leafCalls_product (bs : List Rectangular.Brick) :
+  Rectangular.leafCalls bs = (List.map Rectangular.Brick.terms bs).prod
+Rectangular.cutShape_balanced {d : ℕ} {S T : ExactNorm.Shape d} (hS : ExactNorm.Circuit.Balanced S)
+  (hT : ExactNorm.Circuit.Balanced T) : Rectangular.Shape.Balanced (↑d) (Rectangular.cutShape S T)
+Rectangular.cut_flipFirst {d : ℕ} (S T : ExactNorm.Shape d) :
+  Rectangular.cutShape Sᶜ T = (Rectangular.cutShape S T).flipFirst
+Rectangular.cut_flipSecond {d : ℕ} (S T : ExactNorm.Shape d) :
+  Rectangular.cutShape S Tᶜ = (Rectangular.cutShape S T).flipSecond
+Rectangular.cut_exchange {d : ℕ} (S T : ExactNorm.Shape d) :
+  Rectangular.cutShape T S = (Rectangular.cutShape S T).exchange
+Rectangular.flip_term_value {d : ℕ} {w : ExactNorm.Width d} (p : ExactNorm.Term w) :
+  (Rectangular.flipTerm p).value = p.value
+Rectangular.exchange_term_dot {d : ℕ} {w : ExactNorm.Width d} (p q : ExactNorm.Term w) :
+  BooleanVerification.Vector.dot p.value q.value = BooleanVerification.Vector.dot q.value p.value
+Rectangular.orient_terms {d : ℕ} {w : ExactNorm.Width d} (p q : ExactNorm.Term w) :
+  ∃ p' q',
+    Rectangular.cutShape p'.cut q'.cut = (Rectangular.cutShape p.cut q.cut).orient ∧
+      BooleanVerification.Vector.dot p'.value q'.value = BooleanVerification.Vector.dot p.value q.value
+Rectangular.padding_dimensions {d : ℕ} {w : ExactNorm.Width d} (p q : ExactNorm.Term w) (m : ℕ) (hm : 1 ≤ m)
+  (hw : ∀ (i : ExactNorm.Group d), w i ≤ m)
+  (hac : Finset.card (ExactNorm.Regions.a p.cut q.cut) ≤ Finset.card (ExactNorm.Regions.e p.cut q.cut)) :
+  Fintype.card (Rectangular.AxisB p q) ≤ m ^ Finset.card (ExactNorm.Regions.b p.cut q.cut) ∧
+    Fintype.card (Rectangular.AxisA p q) ≤ m ^ Finset.card (ExactNorm.Regions.e p.cut q.cut) ∧
+      Fintype.card (Rectangular.AxisC p q) ≤ m ^ Finset.card (ExactNorm.Regions.e p.cut q.cut) ∧
+        Fintype.card (Rectangular.AxisE p q) ≤ m ^ Finset.card (ExactNorm.Regions.c p.cut q.cut)
+Rectangular.sameWitnessPlan_valid {d : ℕ} {w : ExactNorm.Width d} (p q : ExactNorm.Term w) (m R : ℕ) (hm : 1 ≤ m)
+  (hw : ∀ (i : ExactNorm.Group d), w i ≤ m)
+  (hac : Finset.card (ExactNorm.Regions.a p.cut q.cut) ≤ Finset.card (ExactNorm.Regions.e p.cut q.cut))
+  (W :
+    Rectangular.Witness ℚ (Fin (m ^ Finset.card (ExactNorm.Regions.b p.cut q.cut)))
+      (Fin (m ^ Finset.card (ExactNorm.Regions.e p.cut q.cut)))
+      (Fin (m ^ Finset.card (ExactNorm.Regions.c p.cut q.cut))) (Fin R))
+  (H : W.Valid) : Rectangular.PairPlan.Valid p q (Rectangular.sameWitnessPlan p q m R hm hw hac W)
+Rectangular.Witness.tensor_coefficient {R I J K T I' J' K' T' : Type} [CommSemiring R] [Fintype T] [Fintype T']
+  (W : Rectangular.Witness R I J K T) (V : Rectangular.Witness R I' J' K' T') (p : (I × I') × J × J')
+  (q : (J × J') × K × K') (z : (I × I') × K × K') :
+  (W.tensor V).coefficient p q z =
+    W.coefficient (p.1.1, p.2.1) (q.1.1, q.2.1) (z.1.1, z.2.1) *
+      V.coefficient (p.1.2, p.2.2) (q.1.2, q.2.2) (z.1.2, z.2.2)
+Rectangular.Witness.tensor_valid {R I J K T I' J' K' T' : Type} [CommSemiring R] [Fintype T] [Fintype T']
+  [DecidableEq I] [DecidableEq J] [DecidableEq K] [DecidableEq I'] [DecidableEq J'] [DecidableEq K']
+  {W : Rectangular.Witness R I J K T} {V : Rectangular.Witness R I' J' K' T'} (hW : W.Valid) (hV : V.Valid) :
+  (W.tensor V).Valid
+Rectangular.Witness.tensor_terms {T T' : Type} [Fintype T] [Fintype T'] :
+  Fintype.card (T × T') = Fintype.card T * Fintype.card T'
+Rectangular.Witness.restrict_valid {R I J K T I' J' K' : Type} [CommSemiring R] [Fintype T] [DecidableEq I]
+  [DecidableEq J] [DecidableEq K] [DecidableEq I'] [DecidableEq J'] [DecidableEq K']
+  {W : Rectangular.Witness R I' J' K' T} (hW : W.Valid) (ei : I ↪ I') (ej : J ↪ J') (ek : K ↪ K') :
+  (W.restrict ei ej ek).Valid
+Rectangular.pad_at {R I J I' J' : Type} [Semiring R] [Fintype I] [Fintype J] [DecidableEq I'] [DecidableEq J']
+  (ei : I ↪ I') (ej : J ↪ J') (X : Rectangular.Mat R I J) (i : I) (j : J) :
+  Rectangular.pad ei ej X (ei i, ej j) = X (i, j)
+Rectangular.pad_outside_column {R I J I' J' : Type} [Semiring R] [Fintype I] [Fintype J] [DecidableEq I']
+  [DecidableEq J'] (ei : I ↪ I') (ej : J ↪ J') (X : Rectangular.Mat R I J) (i : I') (j : J') (h : ∀ (b : J), ej b ≠ j) :
+  Rectangular.pad ei ej X (i, j) = 0
+Rectangular.crop_mm_pad {R I J K I' J' K' : Type} [Semiring R] [Fintype I] [Fintype J] [Fintype K] [Fintype J']
+  [DecidableEq I'] [DecidableEq J'] [DecidableEq K'] (ei : I ↪ I') (ej : J ↪ J') (ek : K ↪ K')
+  (X : Rectangular.Mat R I J) (Y : Rectangular.Mat R J K) :
+  Rectangular.crop ei ek (Rectangular.mm (Rectangular.pad ei ej X) (Rectangular.pad ej ek Y)) = Rectangular.mm X Y
+Rectangular.Plan.correct {R I J K : Type} [CommSemiring R] [Fintype I] [Fintype J] [Fintype K]
+  (P : Rectangular.Plan R I J K) (h : P.Valid) (X : Rectangular.Mat R I J) (Y : Rectangular.Mat R J K) :
+  P.run X Y = Rectangular.mm X Y
+structure Rectangular.Shape.Balanced (d : ℝ) (s : Rectangular.Shape) : Prop
+number of parameters: 2
+fields:
+  Rectangular.Shape.Balanced.a_nonneg : 0 ≤ s.a
+  Rectangular.Shape.Balanced.b_nonneg : 0 ≤ s.b
+  Rectangular.Shape.Balanced.e_nonneg : 0 ≤ s.e
+  Rectangular.Shape.Balanced.c_nonneg : 0 ≤ s.c
+  Rectangular.Shape.Balanced.total : s.total = d
+  Rectangular.Shape.Balanced.ab_lower : d / 3 ≤ s.a + s.b
+  Rectangular.Shape.Balanced.ab_upper : s.a + s.b ≤ 2 * d / 3
+  Rectangular.Shape.Balanced.ae_lower : d / 3 ≤ s.a + s.e
+  Rectangular.Shape.Balanced.ae_upper : s.a + s.e ≤ 2 * d / 3
+constructor:
+  Rectangular.Shape.Balanced.mk {d : ℝ} {s : Rectangular.Shape} (a_nonneg : 0 ≤ s.a) (b_nonneg : 0 ≤ s.b)
+    (e_nonneg : 0 ≤ s.e) (c_nonneg : 0 ≤ s.c) (total : s.total = d) (ab_lower : d / 3 ≤ s.a + s.b)
+    (ab_upper : s.a + s.b ≤ 2 * d / 3) (ae_lower : d / 3 ≤ s.a + s.e) (ae_upper : s.a + s.e ≤ 2 * d / 3) :
+    Rectangular.Shape.Balanced d s
+structure Rectangular.Shape.Oriented (d : ℝ) (s : Rectangular.Shape) : Prop
+number of parameters: 2
+fields:
+  Rectangular.Shape.Oriented.balanced : Rectangular.Shape.Balanced d s
+  Rectangular.Shape.Oriented.ba : s.b ≤ s.a
+  Rectangular.Shape.Oriented.ac : s.a ≤ s.c
+  Rectangular.Shape.Oriented.be : s.b ≤ s.e
+constructor:
+  Rectangular.Shape.Oriented.mk {d : ℝ} {s : Rectangular.Shape} (balanced : Rectangular.Shape.Balanced d s)
+    (ba : s.b ≤ s.a) (ac : s.a ≤ s.c) (be : s.b ≤ s.e) : Rectangular.Shape.Oriented d s
+structure Rectangular.ExponentLaws (ω : ℝ → ℝ → ℝ → ℝ) : Prop
+number of parameters: 1
+fields:
+  Rectangular.ExponentLaws.zero : Rectangular.evalExponent ω Rectangular.Shape.zero = 0
+  Rectangular.ExponentLaws.homogeneous : ∀ (t : ℝ) (s : Rectangular.Shape),
+      0 ≤ t →
+        s.Nonnegative → Rectangular.evalExponent ω (Rectangular.Shape.scale t s) = t * Rectangular.evalExponent ω s
+  Rectangular.ExponentLaws.subadditive : ∀ (s t : Rectangular.Shape),
+      s.Nonnegative →
+        t.Nonnegative →
+          Rectangular.evalExponent ω (s.plus t) ≤ Rectangular.evalExponent ω s + Rectangular.evalExponent ω t
+constructor:
+  Rectangular.ExponentLaws.mk {ω : ℝ → ℝ → ℝ → ℝ} (zero : Rectangular.evalExponent ω Rectangular.Shape.zero = 0)
+    (homogeneous :
+      ∀ (t : ℝ) (s : Rectangular.Shape),
+        0 ≤ t →
+          s.Nonnegative → Rectangular.evalExponent ω (Rectangular.Shape.scale t s) = t * Rectangular.evalExponent ω s)
+    (subadditive :
+      ∀ (s t : Rectangular.Shape),
+        s.Nonnegative →
+          t.Nonnegative →
+            Rectangular.evalExponent ω (s.plus t) ≤ Rectangular.evalExponent ω s + Rectangular.evalExponent ω t) :
+    Rectangular.ExponentLaws ω
+def Rectangular.MinEnvelope : (ℝ → ℝ → ℝ → ℝ) → Prop :=
+fun ω => ∀ (x y z : ℝ), 0 ≤ z → z ≤ x → z ≤ y → ω x y z ≤ Rectangular.U x y z
+def Rectangular.Witness.Valid : {R I J K T : Type} →
+  [inst : CommSemiring R] →
+    [inst : Fintype T] →
+      [inst : DecidableEq I] → [inst : DecidableEq J] → [inst : DecidableEq K] → Rectangular.Witness R I J K T → Prop :=
+fun {R I J K T} [CommSemiring R] [Fintype T] [DecidableEq I] [DecidableEq J] [DecidableEq K] W =>
+  ∀ (p : I × J) (q : J × K) (ij : I × K), W.coefficient p q ij = if p.1 = ij.1 ∧ q.2 = ij.2 ∧ p.2 = q.1 then 1 else 0
+def ExactNorm.Circuit.Promised : {d s : ℕ} → {w : ExactNorm.Width d} → ExactNorm.Circuit w s → ℕ → Prop :=
+fun {d s} {w} C L => ∀ (i : Fin s), C.OneNorm i ≤ 2 ^ L
+def BooleanVerification.NormKernel.Exact : {ι : Type} → [inst : Fintype ι] → BooleanVerification.NormKernel ι → Prop :=
+fun {ι} [Fintype ι] K => ∀ (w : BooleanVerification.Vector ι) (z : ℤ), K w = some z → z = w.norm

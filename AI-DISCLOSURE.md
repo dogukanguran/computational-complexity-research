@@ -1,0 +1,7 @@
+# AI disclosure
+
+ChatGPT and Codex contributed substantially to mathematical reasoning, developing proofs and counterexamples, deriving and checking candidate arguments, writing Lean and Python code, adversarial testing, literature search and comparison, and drafting and revising manuscripts and release documentation. ChatGPT supported research discussion and critique. Codex carried out repository work and reproducibility runs, using local tools and primary sources. The distinction describes roles, and work sometimes overlapped.
+
+The human owner sets the research questions, governs release and authorship, and bears scientific responsibility for any submission. AI systems are not academic authors. No attribution to an AI system substitutes for crediting the human authors of prior mathematical work. Internal AI-assisted review carries no claim of independent human expert review.
+
+Lean 4 mechanically checks the elaborated proofs, with Mathlib providing its underlying library. Python supplies executable exact examples, SymPy verifies explicit algebraic identities, and Z3 queries encode particular constraints. Compiler acceptance establishes the checked statements with their hypotheses. Human review of specification fidelity, literature priority, external manuscripts, and the scientific significance of the results remains a separate obligation. [Verification evidence](verification/RESULTS.md)

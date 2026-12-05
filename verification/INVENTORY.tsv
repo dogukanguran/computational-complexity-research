@@ -1,0 +1,242 @@
+declaration	source	line	historical_audit	kind
+Task008.booleanity	IntegerVectorChecks.lean	36	previously listed	principal
+Task008.and_consistency	IntegerVectorChecks.lean	67	added to release audit	principal
+Task008.or_consistency	IntegerVectorChecks.lean	92	added to release audit	principal
+Task008.polarization	IntegerVectorChecks.lean	123	added to release audit	support
+recoverSignedProduct	ResearchSupport/ExactDivision.lean	11	added to release audit	support
+analyticEnvelopeScalar	ResearchSupport/GeometryBounds.lean	8	added to release audit	support
+envelopeExcessCleared	ResearchSupport/GeometryBounds.lean	23	added to release audit	support
+quadraticEnvelopeCleared	ResearchSupport/GeometryBounds.lean	36	added to release audit	support
+BooleanVerification.project_add	BooleanVerification/Algebra.lean	13	previously listed	support
+BooleanVerification.projectType_add	BooleanVerification/Algebra.lean	23	previously listed	support
+BooleanVerification.full_type_coefficient	BooleanVerification/Algebra.lean	28	previously listed	support
+BooleanVerification.project_separated_product	BooleanVerification/Algebra.lean	34	previously listed	support
+BooleanVerification.group_degree_split	BooleanVerification/Algebra.lean	42	previously listed	support
+BooleanVerification.contract_middle	BooleanVerification/Algebra.lean	68	previously listed	support
+BooleanVerification.contract_outer	BooleanVerification/Algebra.lean	84	previously listed	support
+BooleanVerification.same_contraction_sum	BooleanVerification/Algebra.lean	100	previously listed	support
+BooleanVerification.balanced_opposite	BooleanVerification/Algebra.lean	116	added to release audit	support
+BooleanVerification.balanced_opposite_ceil	BooleanVerification/Algebra.lean	127	previously listed	support
+BooleanVerification.ordered_pair_accumulation	BooleanVerification/Algebra.lean	135	previously listed	support
+BooleanVerification.unsat_correct	BooleanVerification/Counting.lean	19	previously listed	principal
+BooleanVerification.truth_mass	BooleanVerification/Counting.lean	32	added to release audit	support
+BooleanVerification.exact_count	BooleanVerification/Counting.lean	41	previously listed	principal
+BooleanVerification.unique_count	BooleanVerification/Counting.lean	46	previously listed	principal
+BooleanVerification.supplied_count_correct	BooleanVerification/Counting.lean	59	previously listed	support
+BooleanVerification.assignment_card	BooleanVerification/Counting.lean	76	previously listed	support
+BooleanVerification.count_upper	BooleanVerification/Counting.lean	90	previously listed	support
+BooleanVerification.count_zero	BooleanVerification/Counting.lean	94	previously listed	support
+BooleanVerification.count_full	BooleanVerification/Counting.lean	97	previously listed	support
+BooleanVerification.NormKernel.dense_exact	BooleanVerification/Kernel.lean	20	previously listed	support
+BooleanVerification.Scalar.dot_failure	BooleanVerification/Kernel.lean	47	previously listed	support
+BooleanVerification.Scalar.run_exact	BooleanVerification/Kernel.lean	57	previously listed	support
+BooleanVerification.Scalar.run_dense	BooleanVerification/Kernel.lean	76	added to release audit	support
+BooleanVerification.Test.failure_left	BooleanVerification/Kernel.lean	92	previously listed	support
+BooleanVerification.Test.failure_right	BooleanVerification/Kernel.lean	96	previously listed	support
+BooleanVerification.Test.failure_tail	BooleanVerification/Kernel.lean	100	previously listed	support
+BooleanVerification.Test.run_refines	BooleanVerification/Kernel.lean	106	added to release audit	support
+BooleanVerification.Test.run_dense	BooleanVerification/Kernel.lean	120	added to release audit	support
+BooleanVerification.verifier_refinement	BooleanVerification/Kernel.lean	136	previously listed	support
+BooleanVerification.count_refinement	BooleanVerification/Kernel.lean	149	previously listed	support
+BooleanVerification.verifier_dense_equivalence	BooleanVerification/Kernel.lean	161	previously listed	support
+BooleanVerification.count_dense_complete	BooleanVerification/Kernel.lean	167	previously listed	support
+BooleanVerification.decode_encode	BooleanVerification/Records.lean	21	previously listed	support
+BooleanVerification.decoded_id	BooleanVerification/Records.lean	25	previously listed	support
+BooleanVerification.Test.passes_nil	BooleanVerification/Semantic.lean	43	added to release audit	support
+BooleanVerification.Test.passes_cons	BooleanVerification/Semantic.lean	45	added to release audit	support
+BooleanVerification.lift_boolean	BooleanVerification/Semantic.lean	75	added to release audit	support
+BooleanVerification.accepts_iff	BooleanVerification/Semantic.lean	124	added to release audit	support
+BooleanVerification.acceptsZero_iff	BooleanVerification/Semantic.lean	128	added to release audit	support
+BooleanVerification.gate_correct	BooleanVerification/Semantic.lean	133	previously listed	support
+BooleanVerification.soundness	BooleanVerification/Semantic.lean	179	previously listed	principal
+BooleanVerification.completeness	BooleanVerification/Semantic.lean	188	previously listed	principal
+BooleanVerification.bit_false	BooleanVerification/Vectors.lean	12	added to release audit	support
+BooleanVerification.bit_true	BooleanVerification/Vectors.lean	13	added to release audit	support
+BooleanVerification.bit_boolean	BooleanVerification/Vectors.lean	15	added to release audit	support
+BooleanVerification.bit_and	BooleanVerification/Vectors.lean	18	added to release audit	support
+BooleanVerification.bit_or	BooleanVerification/Vectors.lean	21	added to release audit	support
+BooleanVerification.bit_not	BooleanVerification/Vectors.lean	24	added to release audit	support
+BooleanVerification.Vector.sum_zero_term	BooleanVerification/Vectors.lean	45	added to release audit	support
+BooleanVerification.Vector.norm_zero	BooleanVerification/Vectors.lean	60	added to release audit	support
+BooleanVerification.Vector.input_consistency	BooleanVerification/Vectors.lean	68	previously listed	support
+BooleanVerification.Vector.constant_consistency	BooleanVerification/Vectors.lean	73	previously listed	support
+BooleanVerification.Vector.not_consistency	BooleanVerification/Vectors.lean	78	previously listed	support
+BooleanVerification.Vector.output_consistency	BooleanVerification/Vectors.lean	91	previously listed	support
+BooleanVerification.Vector.mass_of_supported	BooleanVerification/Vectors.lean	94	added to release audit	support
+BooleanVerification.Vector.padded_booleanity	BooleanVerification/Vectors.lean	102	previously listed	support
+BooleanVerification.Vector.and_consistency	BooleanVerification/Vectors.lean	124	previously listed	support
+BooleanVerification.Vector.or_consistency	BooleanVerification/Vectors.lean	138	previously listed	support
+BooleanVerification.Vector.polarization	BooleanVerification/Vectors.lean	154	previously listed	support
+BooleanVerification.Vector.exact_half	BooleanVerification/Vectors.lean	158	previously listed	support
+ExactNorm.combine_success_capped	ExactNorm/Accumulator.lean	8	added to release audit	support
+ExactNorm.signed_sum_bound	ExactNorm/Accumulator.lean	13	added to release audit	support
+ExactNorm.pair_abs	ExactNorm/Accumulator.lean	30	added to release audit	support
+ExactNorm.Circuit.checkedDenote_capped	ExactNorm/Accumulator.lean	47	added to release audit	support
+ExactNorm.Circuit.guards_cap_factors	ExactNorm/Accumulator.lean	53	previously listed	support
+ExactNorm.Circuit.signed_partial_bound	ExactNorm/Accumulator.lean	81	previously listed	support
+ExactNorm.Circuit.denote_missing	ExactNorm/Bounds.lean	14	previously listed	support
+ExactNorm.Circuit.coeff_abs_le	ExactNorm/Bounds.lean	38	added to release audit	support
+ExactNorm.Circuit.denote_bound	ExactNorm/Bounds.lean	47	added to release audit	support
+ExactNorm.Circuit.qBound_step	ExactNorm/Bounds.lean	67	added to release audit	support
+ExactNorm.Circuit.qBound_mono	ExactNorm/Bounds.lean	71	added to release audit	support
+ExactNorm.Circuit.two_le_base	ExactNorm/Bounds.lean	74	added to release audit	support
+ExactNorm.Circuit.quotient_bound	ExactNorm/Bounds.lean	78	previously listed	support
+ExactNorm.Circuit.bound_cap	ExactNorm/Bounds.lean	121	added to release audit	support
+ExactNorm.Circuit.light_cap	ExactNorm/Bounds.lean	127	added to release audit	support
+ExactNorm.Circuit.quotient_cap	ExactNorm/Bounds.lean	134	added to release audit	support
+ExactNorm.Circuit.attached_cap	ExactNorm/Bounds.lean	138	previously listed	support
+ExactNorm.represented_exact	ExactNorm/Bridge.lean	22	previously listed	explicit proof interface
+ExactNorm.represented_verifier_refinement	ExactNorm/Bridge.lean	37	previously listed	explicit proof interface
+ExactNorm.Split.join_left	ExactNorm/Coordinates.lean	21	added to release audit	support
+ExactNorm.Split.join_right	ExactNorm/Coordinates.lean	25	added to release audit	support
+ExactNorm.Split.sum_join	ExactNorm/Coordinates.lean	62	previously listed	support
+ExactNorm.Split.card_join	ExactNorm/Coordinates.lean	71	previously listed	support
+ExactNorm.sum_swap	ExactNorm/Coordinates.lean	78	added to release audit	support
+ExactNorm.Circuit.factors_balanced	ExactNorm/Factors.lean	64	previously listed	support
+ExactNorm.Circuit.factor_value	ExactNorm/Factors.lean	75	added to release audit	support
+ExactNorm.Circuit.frontier_correct	ExactNorm/Factors.lean	102	previously listed	support
+ExactNorm.Circuit.marker_count	ExactNorm/Frontier.lean	24	previously listed	support
+ExactNorm.Circuit.output_heavy	ExactNorm/Frontier.lean	27	added to release audit	support
+ExactNorm.Circuit.leaf_light_scalar	ExactNorm/Frontier.lean	31	added to release audit	support
+ExactNorm.Circuit.leaf_light_var	ExactNorm/Frontier.lean	35	added to release audit	support
+ExactNorm.Circuit.mul_card	ExactNorm/Frontier.lean	41	added to release audit	support
+ExactNorm.Circuit.other_light	ExactNorm/Frontier.lean	46	previously listed	support
+ExactNorm.Circuit.quotient_skip	ExactNorm/Frontier.lean	68	added to release audit	support
+ExactNorm.Circuit.quotient_add	ExactNorm/Frontier.lean	72	added to release audit	support
+ExactNorm.Circuit.quotient_marker	ExactNorm/Frontier.lean	83	added to release audit	support
+ExactNorm.Circuit.quotient_extend_left	ExactNorm/Frontier.lean	94	added to release audit	support
+ExactNorm.Circuit.quotient_extend_right	ExactNorm/Frontier.lean	105	added to release audit	support
+ExactNorm.Circuit.heavy_expansion	ExactNorm/Frontier.lean	117	previously listed	support
+ExactNorm.Circuit.quotient_local	ExactNorm/Frontier.lean	168	previously listed	support
+ExactNorm.Circuit.quotient_restrict	ExactNorm/Frontier.lean	212	previously listed	support
+ExactNorm.Circuit.quotient_width	ExactNorm/Frontier.lean	217	previously listed	support
+ExactNorm.bounded_spec	ExactNorm/Guarded.lean	20	added to release audit	support
+ExactNorm.combine_spec	ExactNorm/Guarded.lean	28	added to release audit	support
+ExactNorm.success_capped	ExactNorm/Guarded.lean	45	added to release audit	support
+ExactNorm.add_temporary	ExactNorm/Guarded.lean	49	previously listed	support
+ExactNorm.mul_temporary	ExactNorm/Guarded.lean	56	previously listed	support
+ExactNorm.Circuit.checkedDenote_spec	ExactNorm/Guarded.lean	78	previously listed	support
+ExactNorm.Circuit.checkedQuotient_spec	ExactNorm/Guarded.lean	109	previously listed	support
+ExactNorm.Circuit.checkedAttached_spec	ExactNorm/Guarded.lean	158	previously listed	support
+ExactNorm.Circuit.literal_ok	ExactNorm/Guarded.lean	172	added to release audit	support
+ExactNorm.Circuit.stage_ok	ExactNorm/Guarded.lean	180	added to release audit	support
+ExactNorm.Circuit.factors_ok	ExactNorm/Guarded.lean	196	added to release audit	support
+ExactNorm.Circuit.guards_ok	ExactNorm/Guarded.lean	206	added to release audit	support
+ExactNorm.Circuit.guarded_exact	ExactNorm/Guarded.lean	213	previously listed	principal
+ExactNorm.Circuit.guarded_promised	ExactNorm/Guarded.lean	220	previously listed	principal
+ExactNorm.Circuit.path_count_bound	ExactNorm/Paths.lean	22	previously listed	support
+ExactNorm.Circuit.path_count_circuit	ExactNorm/Paths.lean	64	previously listed	support
+ExactNorm.Regions.full	ExactNorm/Schoolbook.lean	16	added to release audit	support
+ExactNorm.Regions.ab	ExactNorm/Schoolbook.lean	28	added to release audit	support
+ExactNorm.Regions.ce	ExactNorm/Schoolbook.lean	35	added to release audit	support
+ExactNorm.Regions.ac	ExactNorm/Schoolbook.lean	38	added to release audit	support
+ExactNorm.Regions.be	ExactNorm/Schoolbook.lean	45	added to release audit	support
+ExactNorm.Regions.card_split	ExactNorm/Schoolbook.lean	52	added to release audit	support
+ExactNorm.Regions.eligible	ExactNorm/Schoolbook.lean	59	previously listed	support
+ExactNorm.pack_restrict	ExactNorm/Schoolbook.lean	98	previously listed	support
+ExactNorm.unpacked_inner	ExactNorm/Schoolbook.lean	130	previously listed	support
+ExactNorm.middle_correct	ExactNorm/Schoolbook.lean	172	previously listed	support
+ExactNorm.outer_correct	ExactNorm/Schoolbook.lean	184	previously listed	support
+ExactNorm.pair_correct	ExactNorm/Schoolbook.lean	190	previously listed	support
+ExactNorm.Circuit.schoolbook_correct	ExactNorm/Schoolbook.lean	202	previously listed	principal
+ExactNorm.coord_empty	ExactNorm/Structural.lean	8	previously listed	support
+ExactNorm.empty_group_norm_zero	ExactNorm/Structural.lean	15	previously listed	support
+ExactNorm.coord_singleton	ExactNorm/Structural.lean	24	added to release audit	support
+ExactNorm.coord_bound	ExactNorm/Structural.lean	38	previously listed	support
+ExactNorm.triple_counts_bound	ExactNorm/Structural.lean	66	previously listed	support
+ExactNorm.Circuit.light_cells	ExactNorm/Structural.lean	96	previously listed	support
+ExactNorm.Circuit.quotient_cells	ExactNorm/Structural.lean	103	previously listed	support
+ExactNorm.Circuit.factor_cells	ExactNorm/Structural.lean	109	previously listed	support
+ExactNorm.Circuit.light_labels_bound	ExactNorm/Structural.lean	116	previously listed	support
+ExactNorm.Circuit.quotient_labels_bound	ExactNorm/Structural.lean	119	previously listed	support
+ExactNorm.Circuit.ordered_pairs_bound	ExactNorm/Structural.lean	122	previously listed	support
+ExactNorm.lookup_tabulate	ExactNorm/Tables.lean	14	previously listed	support
+ExactNorm.tabulate_count	ExactNorm/Tables.lean	20	added to release audit	support
+ExactNorm.Term.store_eq	ExactNorm/Tables.lean	28	added to release audit	support
+ExactNorm.Circuit.stored_eq	ExactNorm/Tables.lean	44	previously listed	support
+ExactNorm.Agrees.mono	ExactNorm/Typed.lean	34	added to release audit	support
+ExactNorm.extend_restrict	ExactNorm/Typed.lean	37	added to release audit	support
+ExactNorm.Circuit.denote_local	ExactNorm/Typed.lean	80	previously listed	support
+ExactNorm.Circuit.add_shapes	ExactNorm/Typed.lean	99	added to release audit	support
+ExactNorm.Circuit.mul_shapes	ExactNorm/Typed.lean	103	added to release audit	support
+ExactNorm.Circuit.coeff_add	ExactNorm/Typed.lean	108	previously listed	support
+ExactNorm.Circuit.coeff_mul	ExactNorm/Typed.lean	117	previously listed	support
+Rectangular.Witness.map_valid	Rectangular/Arithmetic.lean	15	added to release audit	support
+Rectangular.commonDen_pos	Rectangular/Arithmetic.lean	28	added to release audit	support
+Rectangular.clear_cast	Rectangular/Arithmetic.lean	41	added to release audit	support
+Rectangular.scale_pos	Rectangular/Arithmetic.lean	76	added to release audit	support
+Rectangular.cleared_scalar	Rectangular/Arithmetic.lean	88	added to release audit	support
+Rectangular.cleared_exact	Rectangular/Arithmetic.lean	110	previously listed	principal
+Rectangular.sum_product_finset	Rectangular/Bilinear.lean	14	added to release audit	support
+Rectangular.sum_product	Rectangular/Bilinear.lean	27	added to release audit	support
+Rectangular.sum_swap	Rectangular/Bilinear.lean	31	added to release audit	support
+Rectangular.trans_mm	Rectangular/Bilinear.lean	49	added to release audit	support
+Rectangular.Witness.check_iff	Rectangular/Bilinear.lean	75	previously listed	principal
+Rectangular.Witness.expand	Rectangular/Bilinear.lean	86	added to release audit	support
+Rectangular.Witness.correct	Rectangular/Bilinear.lean	107	previously listed	principal
+Rectangular.Witness.rotate_valid	Rectangular/Bilinear.lean	140	previously listed	support
+Rectangular.Witness.transpose_valid	Rectangular/Bilinear.lean	161	previously listed	support
+Rectangular.strassen_valid	Rectangular/Block.lean	39	previously listed	principal
+Rectangular.strassen_correct	Rectangular/Block.lean	43	added to release audit	support
+Rectangular.block_scaled	Rectangular/Block.lean	61	previously listed	support
+Rectangular.block_correct	Rectangular/Block.lean	86	previously listed	support
+Rectangular.mm_cast_int	Rectangular/Contraction.lean	8	added to release audit	support
+Rectangular.Plan.runInteger_correct	Rectangular/Contraction.lean	18	previously listed	support
+Rectangular.accelerated_pair	Rectangular/Contraction.lean	58	previously listed	explicit proof interface
+Rectangular.accelerated_norm	Rectangular/Contraction.lean	84	previously listed	explicit proof interface
+Rectangular.guarded_agree	Rectangular/Contraction.lean	97	previously listed	explicit proof interface
+Rectangular.guarded_accelerated_exact	Rectangular/Contraction.lean	102	previously listed	explicit proof interface
+Rectangular.Shape.turn_legal	Rectangular/Geometry.lean	39	previously listed	support
+Rectangular.Shape.flipFirst_balanced	Rectangular/Geometry.lean	42	added to release audit	support
+Rectangular.Shape.flipSecond_balanced	Rectangular/Geometry.lean	48	added to release audit	support
+Rectangular.Shape.exchange_balanced	Rectangular/Geometry.lean	54	added to release audit	support
+Rectangular.Shape.putMinimum_spec	Rectangular/Geometry.lean	66	added to release audit	support
+Rectangular.Shape.orient_spec	Rectangular/Geometry.lean	103	previously listed	principal
+Rectangular.Shape.r_interval	Rectangular/Geometry.lean	115	previously listed	support
+Rectangular.U_first	Rectangular/Geometry.lean	125	previously listed	support
+Rectangular.U_second	Rectangular/Geometry.lean	126	previously listed	support
+Rectangular.U_symm	Rectangular/Geometry.lean	129	previously listed	support
+Rectangular.U_zero	Rectangular/Geometry.lean	139	previously listed	support
+Rectangular.excess_identity	Rectangular/Geometry.lean	142	previously listed	support
+Rectangular.final_factorization	Rectangular/Geometry.lean	145	previously listed	support
+Rectangular.denominator_positive	Rectangular/Geometry.lean	149	previously listed	support
+Rectangular.analytic_first	Rectangular/Geometry.lean	155	previously listed	support
+Rectangular.analytic_second	Rectangular/Geometry.lean	201	previously listed	support
+Rectangular.analytic_bound	Rectangular/Geometry.lean	212	previously listed	principal
+Rectangular.shape_eq	Rectangular/Hull.lean	43	added to release audit	support
+Rectangular.normalized_intervals	Rectangular/Hull.lean	49	added to release audit	support
+Rectangular.mix_feasible	Rectangular/Hull.lean	69	added to release audit	support
+Rectangular.hull_forward	Rectangular/Hull.lean	81	added to release audit	support
+Rectangular.exact_hull	Rectangular/Hull.lean	146	previously listed	principal
+Rectangular.vertex_feasible	Rectangular/Hull.lean	149	added to release audit	support
+Rectangular.vertex_extreme	Rectangular/Hull.lean	153	previously listed	principal
+Rectangular.vertex_values	Rectangular/Hull.lean	172	previously listed	principal
+Rectangular.vertex_bound	Rectangular/Hull.lean	176	added to release audit	support
+Rectangular.Shape.Balanced.nonnegative	Rectangular/Interpolation.lean	12	added to release audit	support
+Rectangular.Shape.scale_nonnegative	Rectangular/Interpolation.lean	15	added to release audit	support
+Rectangular.Shape.plus_nonnegative	Rectangular/Interpolation.lean	20	added to release audit	support
+Rectangular.analytic_implication	Rectangular/Interpolation.lean	39	previously listed	explicit proof interface
+Rectangular.weighted_interpolation	Rectangular/Interpolation.lean	56	previously listed	explicit proof interface
+Rectangular.vertex_implication_normalized	Rectangular/Interpolation.lean	88	added to release audit	support
+Rectangular.normalize	Rectangular/Interpolation.lean	108	added to release audit	support
+Rectangular.vertex_implication	Rectangular/Interpolation.lean	123	previously listed	explicit proof interface
+Rectangular.cleared_block_exact	Rectangular/Recursion.lean	17	previously listed	support
+Rectangular.runStack_correct	Rectangular/Recursion.lean	58	previously listed	principal
+Rectangular.leafCalls_product	Rectangular/Recursion.lean	77	previously listed	support
+Rectangular.cutShape_balanced	Rectangular/Regions.lean	19	previously listed	support
+Rectangular.cut_flipFirst	Rectangular/Regions.lean	43	added to release audit	support
+Rectangular.cut_flipSecond	Rectangular/Regions.lean	48	added to release audit	support
+Rectangular.cut_exchange	Rectangular/Regions.lean	59	added to release audit	support
+Rectangular.flip_term_value	Rectangular/Regions.lean	72	added to release audit	support
+Rectangular.exchange_term_dot	Rectangular/Regions.lean	82	added to release audit	support
+Rectangular.orient_terms	Rectangular/Regions.lean	88	previously listed	support
+Rectangular.padding_dimensions	Rectangular/Regions.lean	117	previously listed	support
+Rectangular.sameWitnessPlan_valid	Rectangular/Regions.lean	142	previously listed	support
+Rectangular.Witness.tensor_coefficient	Rectangular/Transforms.lean	17	added to release audit	support
+Rectangular.Witness.tensor_valid	Rectangular/Transforms.lean	32	previously listed	principal
+Rectangular.Witness.tensor_terms	Rectangular/Transforms.lean	48	previously listed	support
+Rectangular.Witness.restrict_valid	Rectangular/Transforms.lean	56	previously listed	support
+Rectangular.pad_at	Rectangular/Transforms.lean	77	added to release audit	support
+Rectangular.pad_outside_column	Rectangular/Transforms.lean	86	added to release audit	support
+Rectangular.crop_mm_pad	Rectangular/Transforms.lean	92	previously listed	principal
+Rectangular.Plan.correct	Rectangular/Transforms.lean	130	previously listed	principal
