@@ -9,4 +9,4 @@
 | SymPy and Z3 | One exact geometric factorization. Negated denominator and factor sign checks were unsatisfiable. Integer Booleanity fixture also had no counterexample. |
 | Adversarial cases | Invalid witnesses and crops, signed arithmetic, rational Booleanity cancellation, zero modulo 5 for a nonzero integer norm, empty/unequal-width regions and typed guard edge cases |
 
-The local tests ran on arm64 macOS with Python 3.9.6, SymPy 1.13.3 and Z3 4.13.3. This report contains finite test results and proof checks. No runtime benchmarks are provided. The proposed GitHub Actions workflow was reviewed locally and has no remote run record.
+The local tests ran on arm64 macOS with Python 3.9.6, SymPy 1.13.3 and Z3 4.13.3. This report contains finite test results and proof checks. No runtime benchmarks are provided. These counts and environment details describe the original v0.1.0 replay. The [GitHub Actions run for v0.1.0](https://github.com/dogukanguran/computational-complexity-research/actions/runs/47545272021) completed successfully. CI and local replay concern reproducibility, with independent expert review still open.

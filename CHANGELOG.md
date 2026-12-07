@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.1
+
+- Clarify which public claims are kernel-checked, conditional, restricted to an explicit representation, or unresolved.
+- Separate written proofs, finite executable checks, reproducibility evidence, and independent human expert review.
+- Clarify AI contributions, the responsible research and release policy, and the historical verification record.
+- Add a security policy and a private vulnerability reporting route.
+- Refresh citation and checksum metadata for this documentation update.
+
 ## 0.1.0
 
 - Added a reproducible selection of balanced contraction geometry, the exact six-vertex hull, and rank interpolation with explicit premises.

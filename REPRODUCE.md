@@ -14,7 +14,7 @@ RELEASE_PYTHON=.venv/bin/python bash scripts/reproduce.sh /tmp/complexity-theore
 
 If Elan is absent, install it from its published installer and add its bin directory to PATH. The toolchain name is leanprover/lean4:v4.19.0. Keep the supplied Lake manifest. The reproducibility script checks actual Git revisions; avoid updating the manifest to different revisions. Offline replay requires matching checkouts in .lake/packages and either sufficient time to build Mathlib or its exact cached artifacts. [Elan installation](https://github.com/leanprover/elan)
 
-The script runs lake build, elaborates ReleaseAudit.lean, validates the complete theorem inventory and transitive axioms, checks all Lake pins, and runs the three Lean examples and both Python scripts. Its optional argument saves the raw theorem types and axiom report. No remote CI execution is required to run these commands. For a ZIP snapshot verify its manifest from the extracted root:
+The script runs lake build, elaborates ReleaseAudit.lean, validates the complete theorem inventory and transitive axioms, checks all Lake pins, and runs the three Lean examples and both Python scripts. Its optional argument saves the raw theorem types and axiom report. The local replay is independent of the remote CI service. The executable and symbolic checks exercise finite inputs or specified constraints. For a ZIP snapshot or a tagged Git checkout, verify the matching manifest from its root:
 
 ~~~sh
 shasum -a 256 -c SHA256SUMS

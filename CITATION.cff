@@ -2,8 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software or its formal proofs, cite this version and the relevant theorem or source file."
 title: "Computational Complexity Research"
 type: software
-version: "0.1.0"
-date-released: 2026-12-05
+version: "0.1.1"
 license: Apache-2.0
 repository-code: "https://github.com/dogukanguran/computational-complexity-research"
 authors:

@@ -13,11 +13,21 @@ The public inventory is a dependency-closed selection of finite correctness and 
 
 ## Scientific boundaries
 
+P versus BPP remains unresolved. The repository studies restricted arithmetic-circuit models and finite exact verification. The labels below describe the evidence available in this public artifact.
+
+| Evidence | What it establishes |
+|---|---|
+| Lean theorem | The exact elaborated statement under its stated hypotheses and audited foundations. |
+| Conditional result | An implication from the supplied hypotheses. The rank and exponent inputs are visible in the checked interfaces. |
+| Written proof | A mathematical argument whose assumptions and dependencies must be checked by its reader. |
+| Executable finite check | The reported outcome on the enumerated cases or encoded constraint. |
+| Independent human expert review | A separate evaluation of the mathematics, specification and scientific significance. This artifact records no completed independent expert review. |
+
 The \(49/72\) envelope is an upper bound from a particular numerical rank formula within a geometric framework. Attainment by that envelope at two vertices does not imply a lower bound for tensor rank, PIT, or any implementation. The source includes no fixed-tape runtime theorem or measured speedup. Recent literature reports a different tensor-network contraction route to a smaller leading width exponent at growing degree. Priority and relative practical performance have not been established. [Literature notes](docs/LITERATURE.md)
 
 ## Scope of the two formalization strands
 
-The source audit covers the declarations in the [public inventory](verification/INVENTORY.md). Broader formalization work established mathematical components of both strands, with the remaining phases summarized below.
+The source audit covers the declarations in the [public inventory](verification/INVENTORY.md). The table describes the public components and remaining obligations of the two strands. Its scope is the public source and inventory.
 
 | Phase | Verified scope and open obligation |
 |---|---|
@@ -26,4 +36,4 @@ The source audit covers the declarations in the [public inventory](verification/
 | Rectangular rank | Exact-rank foundations, real homogeneity and subadditivity, rational slack, finite-base witnesses; the upper rank premise at (3,1,1) is external. |
 | Boolean certificate generation | Unique dense extension, substitutions, projection and structural counting; a compiler from the universal partition-polynomial hypothesis is open. |
 | Boolean execution and time | Independent classical norm, ordered composition and conditional cost calculation; full fixed-tape time and off-promise branch costs are open. |
-| Adversarial review | Proofs, negative cases, axiom checks and local archive replay were audited; peer review, priority and final publication are pending. |
+| Adversarial review | Proofs, negative cases, axiom checks and local archive replay were audited; independent human expert review and priority assessment remain open. |
