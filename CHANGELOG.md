@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.2
+
+- Add a standard-library source export checker that verifies hashes and rejects missing, unlisted, and unsafe entries.
+- Add regression tests and document verification of extracted release sources.
+
 ## 0.1.1
 
 - Clarify which public claims are kernel-checked, conditional, restricted to an explicit representation, or unresolved.
